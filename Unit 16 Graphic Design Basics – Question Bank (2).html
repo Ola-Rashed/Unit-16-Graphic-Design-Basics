@@ -1,0 +1,2381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Unit 16 Graphic Design Basics –   </title>
+    <meta
+      name="claude:search"
+      content="Interactive revision    for Grade 2 Unit 16 Graphic Design Basics (typography, hierarchy, color, grids, UI/UX, Figma, design systems). Click a question to reveal its answer, browse lesson tabs, search, and take two practice quizzes."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <style>
+      :root {
+        --bg: #f6f7fb;
+        --card: #fff;
+        --ink: #1b1f2a;
+        --mut: #5b6475;
+        --pri: #5b3df5;
+        --pri2: #ede9ff;
+        --ok: #0f7b4b;
+        --okb: #e3f6ec;
+        --bad: #b3261e;
+        --badb: #fdeceb;
+        --bd: #e1e4ee;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #12141c;
+          --card: #1b1f2b;
+          --ink: #eceff7;
+          --mut: #a3abbd;
+          --pri: #a99bff;
+          --pri2: #2a2552;
+          --ok: #6fe3a8;
+          --okb: #163626;
+          --bad: #ff9a92;
+          --badb: #3a1c1b;
+          --bd: #2d3243;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #12141c;
+        --card: #1b1f2b;
+        --ink: #eceff7;
+        --mut: #a3abbd;
+        --pri: #a99bff;
+        --pri2: #2a2552;
+        --ok: #6fe3a8;
+        --okb: #163626;
+        --bad: #ff9a92;
+        --badb: #3a1c1b;
+        --bd: #2d3243;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.55 system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+      }
+      header {
+        padding: 28px 16px 8px;
+        text-align: center;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(22px, 4vw, 34px);
+      }
+      header p {
+        margin: 6px 0 0;
+        color: var(--mut);
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 0 16px 48px;
+      }
+      .tabs {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 12px 0;
+        position: sticky;
+        top: env(safe-area-inset-top, 0px);
+        background: var(--bg);
+        z-index: 5;
+      }
+      .tab {
+        flex: none;
+        border: 1px solid var(--bd);
+        background: var(--card);
+        color: var(--ink);
+        padding: 8px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        font: inherit;
+        font-size: 14px;
+      }
+      .tab.on {
+        background: var(--pri);
+        color: #fff;
+        border-color: var(--pri);
+      }
+      .tab.q {
+        border-style: dashed;
+      }
+      .bar {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        align-items: center;
+        margin: 6px 0 14px;
+      }
+      .bar input {
+        flex: 1;
+        min-width: 200px;
+        padding: 10px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--bd);
+        background: var(--card);
+        color: var(--ink);
+        font: inherit;
+      }
+      .btn {
+        border: 1px solid var(--bd);
+        background: var(--card);
+        color: var(--ink);
+        padding: 8px 14px;
+        border-radius: 10px;
+        cursor: pointer;
+        font: inherit;
+        font-size: 14px;
+      }
+      .btn.pri {
+        background: var(--pri);
+        color: #fff;
+        border-color: var(--pri);
+      }
+      .info {
+        color: var(--mut);
+        font-size: 14px;
+        margin: 0 0 10px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--bd);
+        border-radius: 14px;
+        margin: 0 0 10px;
+        overflow: hidden;
+      }
+      .qh {
+        display: flex;
+        gap: 12px;
+        padding: 14px;
+        cursor: pointer;
+        align-items: flex-start;
+      }
+      .num {
+        flex: none;
+        min-width: 42px;
+        text-align: center;
+        background: var(--pri2);
+        color: var(--pri);
+        font-weight: 700;
+        border-radius: 10px;
+        padding: 4px 6px;
+        font-size: 14px;
+      }
+      .qt {
+        flex: 1;
+        font-weight: 600;
+      }
+      .bd {
+        flex: none;
+        font-size: 11px;
+        color: var(--mut);
+        border: 1px solid var(--bd);
+        border-radius: 6px;
+        padding: 2px 6px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      .opts {
+        padding: 0 14px 6px 68px;
+        display: grid;
+        gap: 4px;
+      }
+      .opt {
+        padding: 6px 10px;
+        border-radius: 8px;
+        border: 1px solid var(--bd);
+        font-size: 15px;
+      }
+      .opt.right {
+        background: var(--okb);
+        border-color: var(--ok);
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .ans {
+        display: none;
+        margin: 0 14px 14px 68px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        background: var(--okb);
+        color: var(--ink);
+        border-left: 4px solid var(--ok);
+      }
+      .card.open .ans {
+        display: block;
+      }
+      .ans:empty {
+        display: none !important;
+      }
+      .src {
+        margin-top: 10px;
+        padding-top: 8px;
+        border-top: 1px dashed var(--ok);
+      }
+      .src p {
+        margin: 4px 0 0;
+        font-size: 14px;
+      }
+      .sp + .sp {
+        margin-top: 10px;
+      }
+      .src .note {
+        color: var(--bad);
+        font-size: 13px;
+      }
+      .hint {
+        padding: 0 14px 12px 68px;
+        font-size: 13px;
+        color: var(--mut);
+      }
+      .card.open .hint {
+        display: none;
+      }
+      .sec {
+        margin: 22px 0 10px;
+        font-size: 18px;
+        color: var(--pri);
+      }
+      .mcq .opt {
+        cursor: pointer;
+      }
+      .mcq .opt:hover {
+        border-color: var(--pri);
+      }
+      .opt.ok {
+        background: var(--okb);
+        border-color: var(--ok);
+        color: var(--ok);
+        font-weight: 600;
+      }
+      .opt.no {
+        background: var(--badb);
+        border-color: var(--bad);
+        color: var(--bad);
+      }
+      .tfb {
+        display: flex;
+        gap: 8px;
+        padding: 0 14px 14px 68px;
+      }
+      .empty {
+        text-align: center;
+        color: var(--mut);
+        padding: 30px;
+      }
+      .score {
+        position: sticky;
+        bottom: env(safe-area-inset-bottom, 0px);
+        background: var(--card);
+        border: 1px solid var(--bd);
+        border-radius: 12px;
+        padding: 10px 14px;
+        margin-top: 14px;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      @media (max-width: 560px) {
+        .opts,
+        .ans,
+        .hint,
+        .tfb {
+          padding-left: 14px;
+          margin-left: 0;
+        }
+        .ans {
+          margin: 0 14px 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Unit 16 – Graphic Design Basics</h1>
+      <p>
+           · G2 Web and Programming Development · TPK16 Colors
+        combination · TPK18 Digital tools options and uses
+      </p>
+    </header>
+    <div class="wrap">
+      <div class="tabs" id="tabs"></div>
+      <div class="bar" id="bar">
+        <input
+          id="s"
+          type="search"
+          placeholder="Search a question, keyword or number (e.g. 86, contrast, Auto Layout)…"
+        /><button class="btn" id="exp">Show all answers</button
+        ><button class="btn" id="col">Hide all answers</button>
+      </div>
+      <p class="info" id="info"></p>
+      <div id="out"></div>
+    </div>
+    <script>
+      /* Question numbers match the   . Types by number: 1-8 TF, 9-23 MC, 24-30 Complete, 31-100 Written; 101-114 TF, 115-130 MC, 131-139 Complete, 140-230 Written */
+      var D = [
+        [
+          1,
+          "Justified text is the best choice for long paragraphs on screens because it creates even gaps between words.",
+          "False",
+        ],
+        [
+          2,
+          "Visual hierarchy is the arrangement of elements by importance so that users see the most important information first.",
+          "True",
+        ],
+        [
+          3,
+          "Complementary colors sit next to each other on the color wheel, while analogous colors sit opposite each other.",
+          "False",
+        ],
+        [
+          4,
+          "The 60-30-10 rule suggests about 60% dominant neutral, 30% secondary color and 10% accent color.",
+          "True",
+        ],
+        [
+          5,
+          "It is acceptable to rely on color alone to show an error, because everyone can tell red from other colors.",
+          "False",
+        ],
+        [
+          6,
+          "Saturated colors work best for large background areas, while calm tones should be saved for small accents.",
+          "False",
+        ],
+        [
+          7,
+          "Large headlines often look better with slightly tighter letter spacing, while small uppercase labels need looser spacing.",
+          "True",
+        ],
+        [
+          8,
+          "Gutters are the empty space between one column and the next on a grid.",
+          "True",
+        ],
+        [
+          9,
+          "Which typeface category is typically used for code, data and technical content because every character has the same width?",
+          ["Serif", "Monospace", "Sans-serif", "Display"],
+          "B",
+        ],
+        [
+          10,
+          "What is the minimum comfortable size for body text on screen?",
+          ["8 px", "10 px", "12 px", "16 px"],
+          "D",
+        ],
+        [
+          11,
+          "What line height is comfortable for body text?",
+          [
+            "About 140 to 160% of the font size",
+            "Exactly 100% of the font size",
+            "About 50% of the font size",
+            "About 300% of the font size",
+          ],
+          "A",
+        ],
+        [
+          12,
+          "Which tool of hierarchy says that bigger things are noticed first?",
+          ["Spacing", "Weight", "Size", "Position"],
+          "C",
+        ],
+        [
+          13,
+          "How many H1 (main heading) elements should a page normally have?",
+          ["Three", "Two", "One", "As many as possible"],
+          "C",
+        ],
+        [
+          14,
+          "Which scanning pattern describes people reading text-heavy pages across the top, then down the left side?",
+          ["F-pattern", "O-pattern", "L-pattern", "Z-pattern"],
+          "A",
+        ],
+        [
+          15,
+          "Which property of color describes how intense or pure a color is, from gray to vivid?",
+          ["Hue", "Temperature", "Brightness", "Saturation"],
+          "D",
+        ],
+        [
+          16,
+          "Which color scheme uses one hue in different tints and shades?",
+          ["Analogous", "Monochromatic", "Complementary", "Triadic"],
+          "B",
+        ],
+        [
+          17,
+          "What is the minimum WCAG AA contrast ratio for normal text?",
+          ["2 : 1", "1 : 1", "21 : 1", "4.5 : 1"],
+          "D",
+        ],
+        [
+          18,
+          "Which color is commonly associated with trust, calm and professionalism?",
+          ["Orange / Yellow", "Blue", "Red", "Black"],
+          "B",
+        ],
+        [
+          19,
+          "In the 60-30-10 rule, what does the 10% represent?",
+          [
+            "The secondary color",
+            "The error color",
+            "A bold accent color",
+            "The dominant neutral",
+          ],
+          "C",
+        ],
+        [
+          20,
+          "Which combination from the book fails WCAG AA for normal text?",
+          [
+            "Orange text on a yellow background",
+            "White text on dark teal",
+            "White text on #2563EB",
+            "Black text on white",
+          ],
+          "A",
+        ],
+        [
+          21,
+          "How many columns does a typical desktop grid use?",
+          ["24", "12", "6", "4"],
+          "B",
+        ],
+        [
+          22,
+          "Why are 12 columns popular?",
+          [
+            "Figma only supports 12 columns",
+            "12 is the only number that works with margins",
+            "12 is the smallest possible grid",
+            "12 divides evenly into 2, 3, 4 and 6",
+          ],
+          "D",
+        ],
+        [
+          23,
+          "Which spacing system uses multiples of 8, such as 8, 16, 24, 32 and 48?",
+          [
+            "The 8-point system",
+            "The type scale",
+            "The F-pattern",
+            "The 60-30-10 rule",
+          ],
+          "A",
+        ],
+        [
+          24,
+          "Font weight is measured from 100 (Thin) to ______ (Black).",
+          "900",
+        ],
+        [
+          25,
+          "To keep a line readable, aim for ______ to 75 characters per line.",
+          "45",
+        ],
+        [
+          26,
+          "The squint test helps you check the order of your ______.",
+          "hierarchy",
+        ],
+        [
+          27,
+          "Warm colors are red, orange and yellow, while cool colors are blue, green and ______.",
+          "purple",
+        ],
+        [
+          28,
+          "Contrast is measured as a ratio from 1:1 (identical) to ______ : 1 (black on white).",
+          "21",
+        ],
+        [
+          29,
+          "Colors that sit opposite each other on the color wheel are called ______ colors.",
+          "complementary",
+        ],
+        [
+          30,
+          "The space between the content and the edge of the page is called the ______.",
+          "margin",
+        ],
+        [
+          31,
+          "Define typography.",
+          "Typography is the art and technique of arranging text so that it is readable, clear and pleasing.",
+        ],
+        [
+          32,
+          "Define line height (leading) and letter spacing (tracking).",
+          "Line height is the vertical distance from one line of text to the next. Letter spacing is the space between characters.",
+        ],
+        [
+          33,
+          "State two rules of thumb for choosing font families in a project.",
+          "Use one or two families only; when pairing two, make them clearly different (for example a serif heading with a sans-serif body) rather than slightly different.",
+        ],
+        [
+          34,
+          "Define visual hierarchy.",
+          "Visual hierarchy is the arrangement of elements by importance, so that users see the most important information first and the least important last.",
+        ],
+        [
+          35,
+          "List the six tools that create visual hierarchy.",
+          "Size, weight, color, contrast, spacing and position.",
+        ],
+        [
+          36,
+          "Describe the four levels of text hierarchy.",
+          "H1 (main heading): the largest and boldest, one per page; H2 (subheading): smaller, introduces a section; body text: the paragraph content at a comfortable reading size; caption: the smallest level for notes, dates and labels.",
+        ],
+        [
+          37,
+          "What are the F-pattern and the Z-pattern?",
+          "The F-pattern: people often scan text-heavy pages across the top, then down the left side with shorter sweeps. The Z-pattern: logo, navigation, a diagonal across, then the call to action, used for simple pages with little text. Both are tendencies, not laws.",
+        ],
+        [
+          38,
+          "Explain the squint test.",
+          "Squint at your design until the text blurs, or zoom out to 25%. The elements you can still see are the top of your hierarchy. If they are not the headline and main button, adjust sizes, weights and colors.",
+        ],
+        [
+          39,
+          "Name the three properties of color.",
+          "Hue, saturation and brightness (lightness).",
+        ],
+        [
+          40,
+          "What is color temperature? Give examples.",
+          "Warm colors (red, orange, yellow) feel energetic and close; cool colors (blue, green, purple) feel calm and distant.",
+        ],
+        [
+          41,
+          "What does blue commonly suggest, and where is it often used?",
+          "Trust, calm and professionalism; used for banks, technology, health and social apps.",
+        ],
+        [
+          42,
+          "What do red and green commonly suggest in an interface?",
+          "Red suggests energy, urgency and danger (used for sales, errors and warnings); green suggests growth, nature and success (used for finance, wellness and success messages).",
+        ],
+        [
+          43,
+          "Why do the book's color associations need to be treated as tendencies, not laws?",
+          "Colors carry associations, but these vary between cultures and individuals.",
+        ],
+        [
+          44,
+          "What are the four types of colors in a typical interface palette?",
+          "Primary color, secondary/accent colors, neutrals, and semantic colors (green success, red error, yellow warning, blue information).",
+        ],
+        [
+          45,
+          "Why is a palette of five or six colors easier to keep consistent than ten?",
+          "Fewer colors keep the hierarchy strong and are easier to reuse consistently; every extra hue weakens the hierarchy.",
+        ],
+        [
+          46,
+          "Why should you save colors as color styles in Figma?",
+          "Every use points to one source and can be changed everywhere at once, for example a style named Primary/Teal.",
+        ],
+        [
+          47,
+          "What are the WCAG minimum contrast ratios for large text and for UI components at level AA?",
+          "Large text (18 pt, or 14 pt bold, and above): 3 : 1. Icons, input borders and other UI components: 3 : 1.",
+        ],
+        [
+          48,
+          "Give two tools that can check contrast.",
+          "The Stark and Contrast plugins for Figma and the WebAIM contrast checker.",
+        ],
+        [
+          49,
+          "Why should body text on screen be at least 16 px, and how small can captions go?",
+          "Body text for reading should usually be at least 16 px so it is comfortable to read, especially on phones. Captions can go down to 12 px but not much smaller.",
+        ],
+        [
+          50,
+          "List four common typography mistakes and their fixes.",
+          "Any four of: too many fonts (limit to one or two families); tiny text (keep body at 16 px or more); low contrast (check contrast); cramped lines (line height about 150%); all caps everywhere (caps only for short labels); long lines (45 to 75 characters).",
+        ],
+        [
+          51,
+          "Name the four typeface categories with one example of each.",
+          "Sans-serif (Inter, Roboto, Helvetica); serif (Georgia, Merriweather); monospace (Roboto Mono, Courier); display (Lobster, Bebas Neue).",
+        ],
+        [
+          52,
+          "List four common color mistakes.",
+          "Any four of: too many colors; pure black and pure white everywhere; saturated colors for large areas; ignoring the meaning of colors; picking colors by taste alone.",
+        ],
+        [
+          53,
+          "Why do mid-tone brand colors need extra care when used behind white text?",
+          "White text on a mid-tone such as #4A90D9 gives only about 3.3 : 1, which fails AA for normal text. Teams darken the color (for example #2563EB, about 5.2 : 1) before using it behind white labels.",
+        ],
+        [
+          54,
+          "About what share of men has some form of color vision deficiency, and what design rule follows?",
+          "About 1 in 12 men. Do not rely on color alone: add an icon, a label or a message so meaning never depends on color.",
+        ],
+        [
+          55,
+          "Define a grid system and state its benefits.",
+          "A grid system is an invisible structure of columns that every element on the page snaps to. It creates alignment, rhythm and consistency, and makes designs faster to build because many decisions are already made.",
+        ],
+        [
+          56,
+          "Define columns, margins and gutters.",
+          "Columns are the vertical bands that content is placed in; margins are the empty space between the content and the page edge; gutters are the empty space between one column and the next.",
+        ],
+        [
+          57,
+          "Give the typical grid values for desktop, tablet and mobile (columns).",
+          "Desktop 12 columns, tablet 8 columns, mobile 4 columns.",
+        ],
+        [
+          58,
+          "Give the typical margin and gutter values on desktop and mobile.",
+          "Margins: 80 px on desktop and 16 to 24 px on mobile. Gutters: 24 px on desktop and 16 px on mobile.",
+        ],
+        [
+          59,
+          "State the principle of proximity.",
+          "Elements placed close together are seen as related, and elements placed far apart are seen as separate.",
+        ],
+        [
+          60,
+          "Define white space and say whether it is wasted space.",
+          "White space (negative space) is the empty area around and between elements. It is not wasted: it gives the eye a place to rest, separates groups, emphasizes important elements and makes a design feel calm and premium.",
+        ],
+        [
+          61,
+          "Differentiate micro and macro white space.",
+          "Micro white space is the small gaps between lines, letters and list items. Macro white space is the larger spaces between sections, around images and in page margins.",
+        ],
+        [
+          62,
+          "What is the 8-point system and why is it useful?",
+          "Using multiples of 8 (8, 16, 24, 32, 40, 48, 64, 80) for spacing. A short set of values makes spacing consistent, speeds up decisions and lines up with screen sizes and developer code. Steps of 4 are allowed for fine adjustments.",
+        ],
+        [
+          63,
+          "Compare serif and sans-serif typefaces (character, typical use, examples).",
+          "Sans-serif: clean, modern, no decorative strokes; used for interfaces and body text on screens; e.g. Inter, Roboto, Helvetica. Serif: small strokes at letter ends, classic and formal; used for editorial, books and traditional brands; e.g. Georgia, Merriweather.",
+        ],
+        [
+          64,
+          "Compare monospace and display typefaces.",
+          "Monospace: every character has the same width; used for code, data and technical content (Roboto Mono, Courier). Display: expressive and decorative; used for large headlines, logos and posters (Lobster, Bebas Neue).",
+        ],
+        [
+          65,
+          "Compare centered, left-aligned and justified text.",
+          "Left-aligned text is easiest to read for left-to-right languages. Centered text works for short headings and buttons, not long paragraphs. Justified text should be avoided on screens because it creates uneven gaps between words.",
+        ],
+        [
+          66,
+          "Compare tight and loose line height and give the recommended range for body text and headlines.",
+          "Too tight and the lines collide; too loose and the paragraph falls apart. Body text: about 140 to 160%. Large headlines can be tighter, around 110 to 120%.",
+        ],
+        [
+          67,
+          "Compare complementary and analogous colors with an example of each.",
+          "Complementary colors are opposite on the wheel (e.g. blue and orange); they give maximum contrast and energy and are used sparingly for accents. Analogous colors are neighbors (e.g. teal, green, yellow-green); they look calm and natural but offer little contrast.",
+        ],
+        [
+          68,
+          "Compare triadic and monochromatic color schemes.",
+          "Triadic uses three evenly spaced colors and looks vibrant and balanced. Monochromatic uses one hue in different tints and shades and looks safe and cohesive.",
+        ],
+        [
+          69,
+          "Compare Level AA and Level AAA contrast requirements for normal and large text.",
+          "Normal text: AA 4.5 : 1, AAA 7 : 1. Large text: AA 3 : 1, AAA 4.5 : 1.",
+        ],
+        [
+          70,
+          "Compare hue, saturation and brightness.",
+          "Hue is the basic color family and its position on the wheel; saturation is how intense or pure the color is; brightness (lightness) is how light or dark it is.",
+        ],
+        [
+          71,
+          "Compare primary colors with semantic colors in a palette.",
+          "Primary color is the brand color used for main buttons and key elements; semantic colors carry meaning (green for success, red for error, yellow for warning, blue for information).",
+        ],
+        [
+          72,
+          "Compare warm colors and cool colors.",
+          "Warm colors (red, orange, yellow) feel energetic and close. Cool colors (blue, green, purple) feel calm and distant.",
+        ],
+        [
+          73,
+          "Compare the four text levels H1, H2, body and caption.",
+          "H1 is the largest and boldest, one per page, and states what the page is about. H2 is smaller and introduces a section. Body text is the paragraph content at a comfortable reading size. Caption is the smallest level, used for notes, dates and labels.",
+        ],
+        [
+          74,
+          "Compare an error shown by color alone with an error shown by color, icon and message.",
+          "Color alone fails people with color vision deficiency, who may not notice it. Adding an icon and a text message (for example 'Invalid email address') makes the error clear to everyone.",
+        ],
+        [
+          75,
+          "Compare padding, margin and gap.",
+          "Padding is the inner space between a component's edge and its content. Margin is the outer space that separates an element from its neighbors. Gap is the space Figma places between items inside an Auto Layout frame; it plays the role of margin between siblings.",
+        ],
+        [
+          76,
+          "Compare the 12-column desktop grid with the 4-column mobile grid.",
+          "Desktop: 12 columns, margins of about 80 px and gutters of about 24 px. Mobile: 4 columns, margins of 16 to 24 px and gutters of about 16 px. Tablet sits between with 8 columns.",
+        ],
+        [
+          77,
+          "A paragraph is set at 16 px. Calculate the comfortable line-height range in pixels.",
+          "140% to 160% of 16 px gives about 22.4 px to 25.6 px; the book's example is 24 to 26 px.",
+        ],
+        [
+          78,
+          "A project uses five different fonts and tiny 10 px body text. List two mistakes and give a fix for each.",
+          "Too many fonts: limit to one or two families. Tiny text: keep body text at 16 px or more.",
+        ],
+        [
+          79,
+          "Create a type scale for a poster from H1 to caption using the book's example sizes and weights.",
+          "H1 48 px Black 900; H2 32 px Semi Bold 600; H3 24 px Semi Bold 600; Body 16 px Regular 400; Caption 12 px Medium 500.",
+        ],
+        [
+          80,
+          "Name three ways to make a heading stand out using only one font family.",
+          "Increase its size, use a heavier weight, change letter spacing or case, and give it more space around it.",
+        ],
+        [
+          81,
+          "A headline in large size looks loose, while a small uppercase label looks cramped. What letter-spacing changes does the book suggest?",
+          "Large headlines often look better slightly tighter (about -2% to -4%); small uppercase labels and captions need slightly looser spacing (about 5 to 10%).",
+        ],
+        [
+          82,
+          "Choose a heading and body font pairing for a blog and justify it.",
+          "Merriweather Bold with Open Sans Regular gives a warm, readable feeling popular for blogs and news. Alternative: Georgia Bold with Inter Regular for an editorial, trustworthy look.",
+        ],
+        [
+          83,
+          "A poster has a title, subtitle, paragraph and author name. Describe the book's six-step method to give it a clear hierarchy.",
+          "1) Rank the content. 2) Assign sizes that follow the ranking with clear jumps (e.g. 120, 36, 18, 12). 3) Add weight: Black or Bold for the top level, Regular for the paragraph. 4) Set spacing: more space above a heading than below it. 5) Add one accent. 6) Squint and check the order again.",
+        ],
+        [
+          84,
+          "A design looks like 'a room where everyone is shouting at once'. Which design concept is missing and how would you fix it?",
+          "Visual hierarchy is missing. Rank the content and use size, weight, color, spacing and position so the most important element is seen first.",
+        ],
+        [
+          85,
+          "A designer uses a red 'Confirm' button and a green 'Delete' button. What is wrong?",
+          "Ignoring meaning: red signals danger or errors and green signals success, so the colors send the wrong signal. Use a neutral or primary color for Confirm and red for Delete.",
+        ],
+        [
+          86,
+          "Is white text on #4A90D9 acceptable for normal body text? Explain and suggest a fix.",
+          "No. The contrast is about 3.3 : 1, below the 4.5 : 1 required for normal text. Darken the blue (for example #2563EB, about 5.2 : 1) or use dark text.",
+        ],
+        [
+          87,
+          "A design uses 60% light gray, 30% teal and 10% orange. Does this follow the 60-30-10 rule? Which part is the accent?",
+          "Yes. 60% is the dominant neutral (light gray), 30% is the secondary color (teal) and 10% is the bold accent (orange).",
+        ],
+        [
+          88,
+          "A form shows an error only by turning the input border red. Redesign it so it is accessible.",
+          "Do not rely on color alone: add an error icon and a clear text message such as 'Invalid email address', keeping a coral or red border.",
+        ],
+        [
+          89,
+          "A button has these states: default, hover/focus, pressed, disabled, error. Describe how color changes in each.",
+          "Default: the normal color (e.g. blue with white text); hover/focus: slightly darker or a visible focus ring; pressed: a deeper shade; disabled: gray, low emphasis; error: red or coral outline plus a message.",
+        ],
+        [
+          90,
+          "Text sits on top of a busy photograph and is hard to read. Give two fixes from the book.",
+          "Add a dark overlay on the image, or place the text on a solid background behind it.",
+        ],
+        [
+          91,
+          "Why does the book suggest #111111 and #FAFAFA instead of pure black and white, and what is advised for dark mode?",
+          "Slightly softened tones feel more refined and are easier on the eyes. For dark mode, use off-white on near-black (such as #0D0D0D), because pure white on pure black can glare.",
+        ],
+        [
+          92,
+          "Choose a five-color palette for a finance app and justify it using color psychology and the 60-30-10 rule.",
+          "Example: 60% light neutral (off-white and gray backgrounds), 30% blue primary (trust, professionalism), 10% green accent for success and key actions, plus red for errors as a semantic color. Blue suggests trust, green suggests growth and money, and the proportions keep the hierarchy clear.",
+        ],
+        [
+          93,
+          "A page has a 24 px Regular headline and 20 px Regular body text, so it feels flat. Fix the hierarchy.",
+          "Increase the size jump and weight: for example H1 48 px Black, H2 32 px Semi Bold, body 16 px Regular. Add more space above the heading than below it so it clearly belongs to the text that follows.",
+        ],
+        [
+          94,
+          "Body copy is set in 14 px light gray (#AAAAAA) on white. Evaluate it and propose a fix.",
+          "Light gray on white fails the contrast test and 14 px is below the 16 px recommended for body text. Use a darker gray or near-black text with at least 4.5 : 1 contrast and 16 px size.",
+        ],
+        [
+          95,
+          "A designer centers three long paragraphs and justifies a fourth. Critique and correct it.",
+          "Centered text works for short headings and buttons, not long paragraphs, and justified text creates uneven gaps between words on screens. Left-align the paragraphs (right-align for right-to-left languages) with 45 to 75 characters per line.",
+        ],
+        [
+          96,
+          "A dark-mode screen uses pure white (#FFFFFF) text on pure black (#000000). What is the problem and the fix?",
+          "Pure white on pure black can glare. Use softer off-white text on near-black, such as #0D0D0D, for a more comfortable result.",
+        ],
+        [
+          97,
+          "A card has 32 px padding but sits 8 px from the next card. What rule is broken and what is the fix?",
+          "Outer space should be at least as large as inner space. Increase the gap between cards to at least 32 px (for example 32 or 48).",
+        ],
+        [
+          98,
+          "Rewrite spacing values of 10, 18 and 25 px using the 8-point system.",
+          "For example 8 (or 12), 16 and 24 px: choose the nearest multiple of 8, with steps of 4 allowed for small adjustments.",
+        ],
+        [
+          99,
+          "A label sits 24 px from its own input but 8 px from the next input. What is wrong and how do you fix it?",
+          "Proximity is reversed, so the label looks attached to the wrong input. Keep a label closer to its own input than to the next one (small gap inside the group, larger gap between groups).",
+        ],
+        [
+          100,
+          "Explain which layout pattern to choose for a landing page, a product list and a magazine page.",
+          "Landing page: stacked sections (full-width bands, one idea each). Product list: card grid (equal cards in rows of 2, 3 or 4). Magazine: sidebar layout (main content 8 columns plus 4 columns side panel).",
+        ],
+        [
+          101,
+          "UI design is concerned with how a product looks, while UX design is concerned with how the product works and feels.",
+          "True",
+        ],
+        [
+          102,
+          "A beautiful restaurant with a two-hour wait is an example of good UI and poor UX.",
+          "True",
+        ],
+        [
+          103,
+          "A user persona is a real customer whose personal details are copied directly into the design file.",
+          "False",
+        ],
+        [
+          104,
+          "A wireframe is a high-fidelity, colorful picture of the final design that uses real images and brand colors.",
+          "False",
+        ],
+        [
+          105,
+          "Figma runs both in the browser and as a desktop app, and several people can open the same file at once.",
+          "True",
+        ],
+        [
+          106,
+          "A frame in Figma can hold other objects, clip its content, hold a grid and use Auto Layout, but a simple rectangle cannot.",
+          "True",
+        ],
+        [
+          107,
+          "The layer at the bottom of the Layers panel appears in front of all the other layers on the canvas.",
+          "False",
+        ],
+        [
+          108,
+          "Padding is the space between components, while margin or gap is the space inside a component.",
+          "False",
+        ],
+        [
+          109,
+          "When you edit a main component, every instance of it updates, except properties that were overridden in an instance.",
+          "True",
+        ],
+        [
+          110,
+          "Auto Layout is added to a selected frame by pressing Shift + A.",
+          "True",
+        ],
+        [
+          111,
+          "A design system is a shared collection of rules, components and guidelines that keeps a product consistent.",
+          "True",
+        ],
+        [
+          112,
+          "A breakpoint is the screen width at which the layout changes.",
+          "True",
+        ],
+        [
+          113,
+          "A page should have several equally strong primary call-to-action buttons so users have many choices.",
+          "False",
+        ],
+        [
+          114,
+          "WCAG 2.2 level AA requires tap targets of at least 24 x 24 px, while 44 x 44 px is the common recommendation.",
+          "True",
+        ],
+        [
+          115,
+          "Which term describes everything a person can see and touch on a product, such as colors, buttons and icons?",
+          [
+            "Information architecture",
+            "User journey",
+            "User interface (UI)",
+            "User experience (UX)",
+          ],
+          "C",
+        ],
+        [
+          116,
+          "Which tool shows the complete experience of a user over time, including the emotions they feel?",
+          ["Sitemap", "Wireframe", "User journey", "User flow"],
+          "C",
+        ],
+        [
+          117,
+          "Which deliverable is an interactive, clickable model used to test the experience before any code is written?",
+          ["Prototype", "Mockup", "Persona", "Wireframe"],
+          "A",
+        ],
+        [
+          118,
+          "Which research method shows what people really do, which often differs from what they say?",
+          ["Competitor analysis", "Card sorting", "Surveys", "Observation"],
+          "D",
+        ],
+        [
+          119,
+          "According to Jakob Nielsen's research, about how many participants reveal most of the major usability problems?",
+          ["One", "Five", "Five hundred", "Fifty"],
+          "B",
+        ],
+        [
+          120,
+          "Which of the following is the correct order of stages from the least to the most detailed?",
+          [
+            "Mockup, wireframe, prototype",
+            "Mockup, prototype, wireframe",
+            "Prototype, wireframe, mockup",
+            "Wireframe, mockup, prototype",
+          ],
+          "D",
+        ],
+        [
+          121,
+          "Which area of the Figma interface lists every object in the file as a stack so you can rename, reorder, group, hide and lock objects?",
+          ["Canvas", "Layers panel", "Properties panel", "Toolbar"],
+          "B",
+        ],
+        [
+          122,
+          "Which keyboard shortcut selects the Frame tool in Figma?",
+          ["R", "O", "F", "T"],
+          "C",
+        ],
+        [
+          123,
+          "Which shortcut zooms the view to fit everything on screen?",
+          ["Shift + 1", "Ctrl/Cmd + G", "Ctrl/Cmd + D", "Shift + 2"],
+          "A",
+        ],
+        [
+          124,
+          "Which Auto Layout resizing mode stretches an element to use all the available space?",
+          ["Constrain", "Fill container", "Hug contents", "Fixed"],
+          "B",
+        ],
+        [
+          125,
+          "Which marking identifies a main component in the Layers panel?",
+          ["A red flag", "A green square", "A blue circle", "A purple diamond"],
+          "D",
+        ],
+        [
+          126,
+          "Which of the following is NOT one of the five main parts of a design system listed in the book?",
+          ["Animations", "Spacing rules", "Typography", "Colors"],
+          "A",
+        ],
+        [
+          127,
+          "Which approach starts with the smallest screen and adds space and columns as the screen grows?",
+          ["Pixel-perfect", "Desktop-first", "Mobile-first", "Tablet-only"],
+          "C",
+        ],
+        [
+          128,
+          "Which Nielsen heuristic says users should be told what is going on (loading, saved, sent)?",
+          [
+            "Error prevention",
+            "Minimalist design",
+            "Visibility of system status",
+            "Help and documentation",
+          ],
+          "C",
+        ],
+        [
+          129,
+          "Which list gives the four POUR principles of WCAG?",
+          [
+            "Perceivable, Operable, Understandable, Robust",
+            "Perceivable, Optimized, Understandable, Responsive",
+            "Practical, Operable, Universal, Reliable",
+            "Perceivable, Organized, Usable, Responsive",
+          ],
+          "A",
+        ],
+        [
+          130,
+          "Which Figma feature matches the CSS feature 'display: flex'?",
+          ["Variants", "Dev Mode", "Constraints", "Auto Layout"],
+          "D",
+        ],
+        [
+          131,
+          "In a user flow diagram, ovals mark the start and the end, rectangles are steps, and ______ are decisions.",
+          "diamonds",
+        ],
+        [
+          132,
+          "The practice of organizing and labeling content so that people can find what they need is called information ______.",
+          "architecture",
+        ],
+        [
+          133,
+          "The loop of design, test and improve that never really stops is called ______.",
+          "iteration",
+        ],
+        [
+          134,
+          "A ______ is the main container in Figma that represents a screen, a page, a poster or a card.",
+          "frame",
+        ],
+        [
+          135,
+          "A linked copy of a main component is called an ______.",
+          "instance",
+        ],
+        [
+          136,
+          "Variants group the different versions of one component into a single ______.",
+          "set",
+        ],
+        [
+          137,
+          "Professional systems store colors, font sizes and spacing as named ______ shared by design and code.",
+          "tokens",
+        ],
+        [
+          138,
+          "On a phone, a three-card row is usually changed into a vertical ______.",
+          "stack",
+        ],
+        [
+          139,
+          "Figma's ______ Mode (Shift + D) shows developers sizes, spacing, colors and generated CSS.",
+          "Dev",
+        ],
+        [
+          140,
+          "Define UI (User Interface).",
+          "The user interface is everything a person can see and touch on a product: colors, typography, icons, buttons, images, spacing, layout and animation. UI design is concerned with how the product looks and whether its visual language is consistent.",
+        ],
+        [
+          141,
+          "Define UX (User Experience).",
+          "The user experience is the entire journey a person has while using a product: how easy it is to find what they need, how many steps a task takes, what happens when something goes wrong and how they feel afterwards.",
+        ],
+        [
+          142,
+          "Explain the restaurant analogy for UI and UX.",
+          "The UI of a restaurant is the decoration, the menu typography and the plating of the food. The UX is how quickly you are seated, how easy the menu is to understand, whether the food arrives hot and how you feel as you leave.",
+        ],
+        [
+          143,
+          "List four benefits of good UX and UI working together.",
+          "Any four of: higher conversion, lower support costs, trust and loyalty, accessibility (a wider audience).",
+        ],
+        [
+          144,
+          "List the five principles of user-centered design.",
+          "Know the user, keep it simple, be consistent, give feedback and iterate.",
+        ],
+        [
+          145,
+          "What is a user persona and why do designers create one?",
+          "A persona is a fictional but realistic character that represents a group of target users, built from research data. It gives the team a shared picture of who they are designing for, so decisions focus on a specific user instead of the designer's own taste.",
+        ],
+        [
+          146,
+          "List the main items that a useful persona includes.",
+          "A name and photo, a short background, goals, frustrations, behaviors and the context in which the product will be used.",
+        ],
+        [
+          147,
+          "Why should a persona be specific rather than vague, such as 'everyone aged 18 to 65'?",
+          "The more specific the persona, the more useful it is. A vague persona does not help the team make decisions about what a real person needs.",
+        ],
+        [
+          148,
+          "Define a user flow and explain how it is created.",
+          "A user flow is the path a user takes through the product to complete one specific task. To create it: choose one goal, decide where the user starts, list each step and decision, mark where the goal is achieved, then ask whether any step can be removed or combined.",
+        ],
+        [
+          149,
+          "Define information architecture (IA).",
+          "Information architecture is the practice of organizing and labeling content so that people can find what they need without thinking. It decides what goes on which page, how pages are grouped and what each menu item is called.",
+        ],
+        [
+          150,
+          "What is card sorting and what does it reveal?",
+          "Card sorting asks users to group content cards in a way that makes sense to them. It reveals their mental model of how the content should be organized.",
+        ],
+        [
+          151,
+          "What is a sitemap?",
+          "A sitemap is a diagram of all the pages of a product and how they connect, for example Home, then Products (Categories, Product page), About and Contact.",
+        ],
+        [
+          152,
+          "Define a wireframe and state its purpose.",
+          "A wireframe is a simple, low-fidelity sketch that shows where things go on a screen. Its purpose is to agree the layout and the order of information without color or style to distract anyone.",
+        ],
+        [
+          153,
+          "Define a mockup and say who uses it.",
+          "A mockup is a high-fidelity, static picture of the final design with real colors, typography, images, icons and content. It cannot be clicked. It is used to get approval from clients and to give developers a precise visual target.",
+        ],
+        [
+          154,
+          "Why is usability testing done with a small group of real people?",
+          "Testing with a small group (about five people) is surprisingly effective at revealing most major problems. Watching real people shows where they hesitate, misunderstand or fail, so the issues can be fixed and tested again.",
+        ],
+        [
+          155,
+          "What is Figma and what is its biggest advantage?",
+          "Figma is a design tool that runs in the browser and as a desktop app, used to create interfaces, prototypes and design systems. Its biggest advantage is collaboration: several people can open the same file at once, comment and see changes live.",
+        ],
+        [
+          156,
+          "Name the four working areas of the Figma interface.",
+          "Toolbar, Layers panel (left), Canvas (center) and Properties panel (right).",
+        ],
+        [
+          157,
+          "What does the Properties panel show?",
+          "The settings of whatever is selected: size, position, alignment, fill, stroke, corner radius, effects and text options.",
+        ],
+        [
+          158,
+          "What is a Figma frame and when should you use one instead of a rectangle?",
+          "A frame is the main container that holds other objects. Use a frame when the object will contain other things (a screen, a card, a button with text); use a rectangle when it is just a shape such as a background block or divider.",
+        ],
+        [
+          159,
+          "Name three preset frame sizes mentioned in the book.",
+          "Desktop (1440 x 1024), Phone (a common size is 375 x 812) and Presentation (1920 x 1080).",
+        ],
+        [
+          160,
+          "Name the three basic shapes in Figma and their shortcuts.",
+          "Rectangle (R), Ellipse (O) and Line (L).",
+        ],
+        [
+          161,
+          "What does holding Shift do when drawing a rectangle or ellipse?",
+          "It makes a perfect square or a perfect circle.",
+        ],
+        [
+          162,
+          "List four properties you can change on a selected shape.",
+          "Any four of: size and position (W, H, X, Y), fill, stroke, corner radius, opacity.",
+        ],
+        [
+          163,
+          "How is a round profile photo made in Figma?",
+          "Draw an ellipse, then give it an image fill. Because the photo lives inside the shape, resizing the shape crops the picture instead of stretching it.",
+        ],
+        [
+          164,
+          "Why should you work with real content instead of 'Lorem ipsum'?",
+          "Placeholder text hides problems. Real content is longer, shorter or messier than expected, and the layout must survive it.",
+        ],
+        [
+          165,
+          "Give three good layer habits.",
+          "Rename layers meaningfully, group related objects (Ctrl/Cmd + G), lock backgrounds and hide layers you want to keep but not show, and order layers logically with backgrounds at the bottom.",
+        ],
+        [
+          166,
+          "What do the Align and Distribute tools do?",
+          "Align lines up two or more objects (left, horizontal centers, right, top, vertical centers, bottom). Distribute spacing makes the gaps between three or more objects equal.",
+        ],
+        [
+          167,
+          "Define Auto Layout.",
+          "Auto Layout is a Figma feature that makes a frame behave like a flexible container: it arranges children in a row or column, keeps a fixed gap and padding, and resizes itself when content changes. It works like CSS Flexbox.",
+        ],
+        [
+          168,
+          "List the main Auto Layout controls.",
+          "Direction, gap, padding, alignment, space between and resizing (Fixed, Hug contents, Fill container).",
+        ],
+        [
+          169,
+          "Explain Fixed, Hug and Fill.",
+          "Fixed keeps an exact size; Hug shrinks or grows to fit what is inside; Fill stretches to use all the available space.",
+        ],
+        [
+          170,
+          "State four reasons why Auto Layout matters.",
+          "Changing text adjusts the layout automatically; adding or removing items re-flows the rest with the same spacing; spacing stays consistent because it is defined once; designs resize between desktop and mobile more easily.",
+        ],
+        [
+          171,
+          "What is a component and why do designers use components?",
+          "A component is an element defined once and reused everywhere. If every button is drawn by hand, changing a corner radius means editing fifty buttons; with a component, one edit updates every instance.",
+        ],
+        [
+          172,
+          "What are overrides and what does detaching an instance do?",
+          "Overrides let an instance change allowed things such as text or color without breaking the link. Detaching turns the instance into ordinary layers, giving a completely custom version.",
+        ],
+        [
+          173,
+          "Explain variants and give two examples of properties.",
+          "Variants group the versions of one component into one set so the designer switches between them from a dropdown. Examples: a button with Type (Primary, Secondary, Disabled) and Size (Medium, Large); an input with State (Default, Focused, Error).",
+        ],
+        [
+          174,
+          "Why are components named with slashes, such as Button/Primary/Medium?",
+          "Slashes organize names into folders, so Figma builds neat groups and teammates can find things quickly.",
+        ],
+        [
+          175,
+          "Define a design system and give two well-known examples.",
+          "A design system is a shared collection of rules, components and guidelines that keeps a product consistent and lets many people work on it without reinventing everything. Examples: Google's Material Design, Apple's Human Interface Guidelines, Atlassian's design system.",
+        ],
+        [
+          176,
+          "List the five parts of a design system with an example of each.",
+          "Colors (Primary/Blue #2563EB), typography (Heading/XL: Inter Black 64), components (Button, Input, Card), icons (24 px line icons, 2 px stroke), spacing rules (multiples of 8, 12-column grid, 80 px margins).",
+        ],
+        [
+          177,
+          "State five reasons teams use design systems.",
+          "Consistency, speed, quality (components tested for accessibility once), easier handoff, and easier change.",
+        ],
+        [
+          178,
+          "List the six steps to start a small design system.",
+          "Audit existing elements; choose foundations (palette, type scale, spacing scale); build the smallest components first; combine them into cards, navigation and sections; name and document everything; maintain it.",
+        ],
+        [
+          179,
+          "What are design tokens and what do they do in Figma?",
+          "Tokens are named values for colors, font sizes and spacing (for example 'color-primary' or 'space-24') with one name in the design file and the code. In Figma, color styles, text styles and variables play this role; variables can have modes such as Light and Dark.",
+        ],
+        [
+          180,
+          "Define responsive design.",
+          "Responsive design means the design adapts to different screen sizes so it stays usable and attractive everywhere, by planning how content rearranges as the screen changes.",
+        ],
+        [
+          181,
+          "Give the typical widths and columns for desktop, tablet and mobile.",
+          "Desktop 1280 to 1440 px, 12 columns; tablet 768 to 1024 px, 8 columns; mobile 320 to 428 px (375 is common), 4 columns.",
+        ],
+        [
+          182,
+          "List five responsive techniques.",
+          "Stack instead of squeeze; reduce size and spacing; make controls full width; swap navigation (hamburger or bottom tabs); hide or reorder content.",
+        ],
+        [
+          183,
+          "What are constraints in Figma?",
+          "Rules for how objects inside a frame respond when the frame is resized. Horizontal: Left, Right, Left and Right, Center, Scale. Vertical: Top, Bottom, Top and Bottom, Center, Scale.",
+        ],
+        [
+          184,
+          "Define usability and accessibility.",
+          "Usability is how easily and satisfyingly people can use a product to achieve their goals. Accessibility extends this to everyone, including people with visual, hearing, motor or cognitive differences, temporary injuries or difficult situations.",
+        ],
+        [
+          185,
+          "List Nielsen's ten usability heuristics.",
+          "Visibility of system status; match with the real world; user control and freedom; consistency and standards; error prevention; recognition over recall; flexibility and efficiency; minimalist design; help with errors; help and documentation.",
+        ],
+        [
+          186,
+          "Explain the POUR principles of WCAG.",
+          "Perceivable (visible and audible to everyone), Operable (usable with mouse, touch, keyboard and assistive tools), Understandable (clear language and predictable behavior) and Robust (works with many browsers and technologies).",
+        ],
+        [
+          187,
+          "Give five accessibility habits for designers.",
+          "Keep text contrast at 4.5 : 1 or better with text at least 16 px; make tap targets large (44 x 44 px); do not rely on color alone; provide clear focus states; write meaningful labels and alt text.",
+        ],
+        [
+          188,
+          "What three questions should navigation answer at all times?",
+          "Where am I? Where can I go? How do I get back?",
+        ],
+        [
+          189,
+          "List four rules for an effective call to action (CTA).",
+          "One primary CTA per screen with the strongest color and size; use action words that say what happens; make it look clickable; surround it with space and place it where the eye lands; repeat it at natural points with the same wording.",
+        ],
+        [
+          190,
+          "What is microcopy? Give an example.",
+          "Microcopy is the small pieces of text on buttons, labels and messages. 'Create my account' tells people exactly what will happen; 'Submit' does not.",
+        ],
+        [
+          191,
+          "Compare UI and UX using focus, key question and measured by.",
+          "UI: focus is the visual appearance; key question is 'Does it look clear, consistent and attractive?'; measured by visual consistency, brand fit and readability. UX: focus is the overall experience; key question is 'Is it easy, useful and enjoyable to use?'; measured by task success, time on task, errors and satisfaction.",
+        ],
+        [
+          192,
+          "Compare a user flow and a user journey.",
+          "A user flow answers 'which steps does the user take to complete this task?' and focuses on screens and actions for one task. A user journey answers 'what is the user doing, thinking and feeling over the whole experience?', including discovery, use and return. The journey shows where the problems are; flows show how to fix them.",
+        ],
+        [
+          193,
+          "Compare a wireframe, a mockup and a prototype in terms of fidelity and interactivity.",
+          "Wireframe: low fidelity, gray boxes and placeholders, not interactive. Mockup: high fidelity, final colors, fonts and images, not interactive. Prototype: low to high fidelity, same as the mockup plus motion, and it is interactive (clickable).",
+        ],
+        [
+          194,
+          "Compare interviews and surveys as research methods.",
+          "Interviews reveal motivations, needs and frustrations in the users' own words and are used early to understand the problem. Surveys reveal patterns across many people (numbers) and are used to confirm what interviews suggest.",
+        ],
+        [
+          195,
+          "Compare usability testing and competitor analysis as research methods.",
+          "Competitor analysis studies what similar products do well and badly, and is used before designing to find opportunities. Usability testing shows where people get stuck on a design and is used throughout, on wireframes and prototypes.",
+        ],
+        [
+          196,
+          "Compare the Layers panel and the Properties panel.",
+          "The Layers panel (left) lists every object as a stack and is used to select, rename, reorder, group, hide and lock objects. The Properties panel (right) shows the settings of the selected object: size, position, alignment, fill, stroke, corner radius, effects and text options.",
+        ],
+        [
+          197,
+          "Compare a main component and an instance.",
+          "The main component is the original master element, marked with a purple diamond; edits to it update all instances. An instance is a linked copy used across designs; it can have overrides but stays linked.",
+        ],
+        [
+          198,
+          "Compare horizontal and vertical Auto Layout direction with an example of each.",
+          "Horizontal arranges children in a row (e.g. a navigation bar); vertical arranges them in a column (e.g. a card).",
+        ],
+        [
+          199,
+          "Compare small, compound and page-level component families.",
+          "Small elements (button, icon, input, badge, avatar) are built from shapes and text; compound elements (card, search bar, navigation bar, form) are built from several small elements; sections and pages (hero, features section, footer, full screens) are built from compound elements.",
+        ],
+        [
+          200,
+          "Compare desktop and mobile navigation, feature cards and headlines.",
+          "Navigation: horizontal bar with links on desktop, logo plus hamburger menu on mobile. Feature cards: three in a row on desktop, stacked vertically on mobile. Headline: 64 px on desktop, 36 px on mobile.",
+        ],
+        [
+          201,
+          "Compare the hamburger menu and the bottom tab bar.",
+          "A hamburger menu is a three-line icon that opens a hidden menu; it saves space but hides options, so key actions should stay visible. A bottom tab bar has three to five labeled icons at the bottom of a phone screen and is easy to reach with a thumb.",
+        ],
+        [
+          202,
+          "Compare mobile-first design with designing only for desktop.",
+          "Mobile-first starts with the smallest screen, which forces designers to prioritize ruthlessly, then adds space and columns as the screen grows, usually giving a cleaner result on every size. Designing only for desktop ignores phones, which is one of the common beginner mistakes.",
+        ],
+        [
+          203,
+          "Compare 'Recognition over recall' and 'Error prevention'.",
+          "Recognition over recall: show options instead of making people remember them. Error prevention: design so mistakes are hard to make, using confirmations and sensible defaults.",
+        ],
+        [
+          204,
+          "Compare the Figma and CSS pairs: Auto Layout, variables and breakpoints.",
+          "Auto Layout matches display: flex with flex-direction, gap and padding. Variables and styles match CSS custom properties such as --color-primary. Breakpoints match media queries such as @media (min-width: 768px).",
+        ],
+        [
+          205,
+          "Put these in the correct order: prototype, research, mockup, wireframe, testing.",
+          "Research, wireframe, mockup, prototype, testing.",
+        ],
+        [
+          206,
+          "A sign-up form has twelve fields, unclear labels and a tiny button but beautiful colors. Which is weak, UI or UX? Which version would convert more visitors and why?",
+          "The UX is weak (too many fields, unclear labels, a hard-to-find button) even though the UI looks good. A version with three fields, clear labels and an obvious button would convert far more visitors, even with a simple look, because it is easier to complete.",
+        ],
+        [
+          207,
+          "A team keeps arguing about what 'users' want. How can a persona such as Sara Ahmed (22, university student, wants affordable online courses) solve this?",
+          "The team can ask 'What would Sara need here?' instead of arguing about all users. Her goals (affordable courses, own pace, progress tracking) and frustrations (confusing menus, hidden prices, long forms) give a shared picture that guides decisions.",
+        ],
+        [
+          208,
+          "Using Sara Ahmed's frustrations (confusing menus, hidden prices, forms that ask for too much), suggest three design decisions for an online-course app.",
+          "Examples: use a short, clearly labeled menu; show prices clearly on every course card; keep sign-up to the minimum fields needed.",
+        ],
+        [
+          209,
+          "Sketch, in words, a user flow for buying a product with one decision, then say whether any step could be removed.",
+          "Example: Start, Open product, Add to cart, Cart review, Logged in? (No: log in or register; Yes: continue), Enter payment, Confirm order, End. Steps such as a separate review page could be combined with checkout, because every extra step costs users.",
+        ],
+        [
+          210,
+          "Complete the user journey row: stage 'Purchase', action 'Signs up and pays', feeling 'Anxious about payment security'. What is the opportunity for design?",
+          "A short checkout and visible trust signals (for example secure-payment icons and clear messages) to reduce the user's anxiety.",
+        ],
+        [
+          211,
+          "A website menu item is labeled 'Investment options' but users look for prices. What principle of IA is broken and how do you fix it?",
+          "The labeling principle: use the words users use. Rename the item 'Pricing'.",
+        ],
+        [
+          212,
+          "A client wants to approve the look of a new app but does not need to click through it. Which deliverable should you show, and why?",
+          "A mockup, because it is a high-fidelity static picture that shows colors, typography, images and content so the client can approve the look, without the extra cost of building interaction.",
+        ],
+        [
+          213,
+          "A designer starts by choosing brand colors for an app before drawing the layout. Identify the mistake and explain the cost.",
+          "This is the beginner mistake of jumping to colors and styling before the structure is right. Early stages are fast and cheap to change; late stages are polished and expensive to change, so structure problems found after styling cost much more to fix.",
+        ],
+        [
+          214,
+          "A designer names every layer 'Rectangle 14', 'Rectangle 15' and so on. Explain the problem and give a better approach.",
+          "Meaningless names make files hard to work in and hard to hand over. Rename layers with meaningful names such as 'Card Background' and 'Follow Button'.",
+        ],
+        [
+          215,
+          "In the Layers panel, 'Title' is at the top and 'Background' is at the bottom. Which one is in front on the canvas, and where should backgrounds normally be placed?",
+          "'Title' is in front, because the top of the list is the front of the canvas. Backgrounds should be at the bottom, with text and buttons on top.",
+        ],
+        [
+          216,
+          "Three buttons are placed unevenly in a row. Which two tools fix their alignment and spacing?",
+          "Use Align (for example vertical centers) to line them up, and Distribute spacing to make the gaps between them equal.",
+        ],
+        [
+          217,
+          "Describe, step by step, how to build a pricing card with Auto Layout.",
+          "Draw a 320-wide frame with white fill, thin gray stroke and radius 16; press Shift + A, set vertical direction, padding 32 and gap 16; add plan name, price, period and feature list as text; add a button frame with its own Auto Layout (horizontal, centered, padding 12 and 16) set to Fill container; set the card height to Hug contents; duplicate the card twice and change the text.",
+        ],
+        [
+          218,
+          "A button must always fit its text, while a section should stretch across a row. Which resizing mode applies to each?",
+          "The button uses Hug contents; the section uses Fill container.",
+        ],
+        [
+          219,
+          "Design a button component with 6 combinations. State the properties and values.",
+          "Type property: Primary, Secondary, Disabled; Size property: Medium, Large. This gives 3 x 2 = 6 combinations.",
+        ],
+        [
+          220,
+          "A designer wants some instances to show an optional icon and others not. Which component property fixes this?",
+          "A boolean property that shows or hides the icon part; an instance swap property can change which icon is used.",
+        ],
+        [
+          221,
+          "A designer changes the corner radius on one of fifty copied buttons that are not components. What will happen to the others, and how would components change this?",
+          "Nothing changes on the other 49, so each must be edited by hand. If they were instances of a main component, editing the main component would update all of them.",
+        ],
+        [
+          222,
+          "Why does a three-card row on desktop usually become a vertical stack on mobile?",
+          "Three cards side by side do not fit a narrow screen; stacking keeps text readable and tap targets large.",
+        ],
+        [
+          223,
+          "A three-card pricing row must work on a phone. What do you change and which Figma features help?",
+          "Stack the cards vertically (change the Auto Layout direction from horizontal to vertical), make each card Fill container width, keep a consistent gap and test in a frame about 375 px wide.",
+        ],
+        [
+          224,
+          "A logo is pinned Left and a menu icon is pinned Right in a frame. What happens when the frame is widened? What constraint stretches an element?",
+          "Both stay at their edges while the frame gets wider. An element with Left and Right constraints stretches.",
+        ],
+        [
+          225,
+          "Describe how one layout changes between desktop, tablet and mobile.",
+          "Desktop: 12 columns, horizontal navigation, multi-column layouts. Tablet: 8 columns, two-column layouts, smaller margins, navigation may collapse. Mobile: 4 columns, single column, hamburger menu, stacked cards, smaller headlines and 16 to 24 px padding.",
+        ],
+        [
+          226,
+          "Evaluate this error message: 'Error 500'. Which heuristic does it violate and how would you rewrite it?",
+          "It violates 'help with errors' and 'match with the real world'. Rewrite in plain language that says what went wrong and how to fix it, for example 'Something went wrong. Please check your connection and try again.'",
+        ],
+        [
+          227,
+          "Plan a quick usability test for the task 'Find the pricing and start a free trial'.",
+          "Pick the task; recruit three to five people who resemble the persona; ask them to think aloud while using the prototype without helping; observe where they hesitate or click wrong; find patterns, fix the biggest problems first and test again.",
+        ],
+        [
+          228,
+          "A designer's button says 'Submit' and there are three equally strong buttons on one screen. Improve it.",
+          "Keep one primary CTA with the strongest color and largest size, make the others outlined or quieter, and change the label to a verb-led phrase such as 'Start free trial'.",
+        ],
+        [
+          229,
+          "Map each Figma idea to its CSS twin: frame, Hug contents, Fill container, pixels.",
+          "Frame matches a container element such as div, section or header; Hug contents matches width: auto or fit-content; Fill container matches flex: 1 or width: 100%; pixels match rem units (16 px = 1 rem) so text respects the reader's font-size setting.",
+        ],
+        [
+          230,
+          "Write the final checklist you would use before handing a screen to developers.",
+          "Clear hierarchy and obvious main action; colors, fonts and spacing from the design system; works at desktop, tablet and mobile widths; text passes contrast and tap targets are about 44 px; users know where they are, where they can go and what to do next; named layers, Auto Layout, styles or variables.",
+        ],
+      ];
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      }
+      /* Book passages (UI/UX Design theory PDF) with page numbers */
+      var P = {
+        1: [
+          "4",
+          "The user interface is everything a person can see and touch on a product: colors, typography, icons, buttons, images, spacing, layout and animation. UI design is concerned with how the product looks, and with whether its visual language is consistent from one screen to the next.",
+        ],
+        2: [
+          "4",
+          "The user experience is the entire journey a person has while using a product: how easy it is to find what they need, how many steps a task takes, what happens when something goes wrong, and how they feel afterwards. UX design is concerned with how the product works and feels.",
+        ],
+        3: [
+          "4",
+          "The UI of a restaurant is the decoration, the typography on the menu and the way the food is plated. The UX is how quickly you are seated, whether the menu is easy to understand, whether the food arrives hot and how you feel as you leave. A beautiful restaurant with a two-hour wait has good UI and poor UX.",
+        ],
+        4: [
+          "5",
+          "UI: focus is the visual appearance; key question 'Does it look clear, consistent and attractive?'; measured by visual consistency, brand fit, readability. UX: focus is the overall experience; key question 'Is it easy, useful and enjoyable to use?'; measured by task success, time on task, errors, satisfaction.",
+        ],
+        5: [
+          "5",
+          "A sign-up form with twelve fields, unclear labels and a tiny button will lose users even if it is beautifully colored; three fields, clear labels and an obvious button will convert far more visitors. Good UX and UI together lead to: higher conversion, lower support costs, trust and loyalty, and accessibility (a wider audience).",
+        ],
+        6: [
+          "6",
+          "Five principles of user-centered design: Know the user; Keep it simple; Be consistent; Give feedback; Iterate (test early, learn, improve and test again).",
+        ],
+        7: [
+          "6–7",
+          "Interviews: motivations, needs and frustrations in the users' own words (early, to understand the problem). Surveys: patterns across many people (to confirm what interviews suggest). Observation: what people really do, which often differs from what they say. Competitor analysis: what similar products do well and badly (before designing, to find opportunities). Usability testing: where people get stuck on a design (throughout, on wireframes and prototypes).",
+        ],
+        8: [
+          "7",
+          "A user persona is a fictional but realistic character that represents a group of target users. It is built from research data and gives the team a shared picture of who they are designing for. Instead of arguing about what 'users' want, the team asks, 'What would Sara need here?' (Sara Ahmed: 22, university student; goals: affordable online courses, study at her own pace, keep track of her progress; frustrations: confusing menus, hidden prices, forms that ask for too much information.)",
+        ],
+        9: [
+          "7",
+          "A useful persona includes a name and photo, a short background, goals, frustrations, behaviors and the context in which the product will be used. Avoid vague personas such as 'everyone aged 18 to 65'; the more specific the persona, the more useful it is.",
+        ],
+        10: [
+          "7–8",
+          "A user flow is the path a user takes through the product to complete one specific task. It is drawn as a diagram of steps and decisions: ovals mark the start and end, rectangles are steps, and diamonds are decisions. To create a user flow: choose one goal, decide where the user starts, list each step and decision, and mark the point where the goal is achieved. Then ask: can any step be removed or combined? Every extra step costs you users.",
+        ],
+        11: [
+          "8",
+          "A user journey (or journey map) shows the complete experience of a user from the very beginning to the end, including the emotions they feel. A flow focuses on screens and actions for one task; a journey looks at the whole relationship. A user flow answers 'which steps does the user take to complete this task?'. A user journey answers 'what is the user doing, thinking and feeling over the whole experience?'. The journey shows where the problems are, and flows show how to fix them. (Example row: Purchase – signs up and pays – anxious about payment security – short checkout, trust signals.)",
+        ],
+        12: [
+          "8–9",
+          "Information architecture is the practice of organizing and labeling content so that people can find what they need without thinking. It decides what goes on which page, how pages are grouped and what each menu item is called. Card sorting: ask users to group content cards in a way that makes sense to them; this reveals their mental model. Sitemap: a diagram of all pages and how they connect, for example Home, then Products (Categories, Product page), About, Contact. Labeling: use the words users use. Say 'Pricing', not 'Investment options'.",
+        ],
+        13: [
+          "9",
+          "Designers move through stages of increasing detail, called fidelity: Research, Personas and flows, Information architecture, Wireframe, Mockup, Prototype, Test and iterate. A wireframe is a simple, low-fidelity sketch that shows where things go on a screen. Purpose: agree the layout and the order of information. Contains: boxes, lines, placeholder text, labels. No brand colors, no final images.",
+        ],
+        14: [
+          "9",
+          "A mockup is a high-fidelity, static picture of the final design. It applies colors, typography, real images, icons and actual content to the wireframe. It looks like the finished product, but you cannot click it. Mockups are used to get approval from clients and to give developers a precise visual target.",
+        ],
+        15: [
+          "9",
+          "A prototype is an interactive model that simulates how the product behaves. Buttons are clickable, screens link together and transitions can be shown. A prototype lets you test the experience with real users before a single line of code is written.",
+        ],
+        16: [
+          "10",
+          "Wireframe: low fidelity, gray boxes and placeholders, not interactive. Mockup: high fidelity, final colors, fonts and images, not interactive. Prototype: low to high fidelity, same as the mockup plus motion, interactive (clickable). From least to most detailed: wireframe, mockup, prototype.",
+        ],
+        17: [
+          "10",
+          "Usability testing with a small group is surprisingly effective: research by Jakob Nielsen suggests that about five participants reveal most of the major problems. Note where people hesitate, misunderstand or fail, fix those issues and test again. This loop of design, test and improve is called iteration, and it never really stops, even after launch.",
+        ],
+        18: [
+          "9–11",
+          "Early stages are fast and cheap to change; later stages are polished and expensive to change. Common beginner mistakes: skipping research and designing for yourself; jumping straight to colors and styling before the structure is right; using too many fonts, colors and effects; designing only for desktop; never testing the design with real people.",
+        ],
+        19: [
+          "12",
+          "Figma is a design tool that runs in your browser and as a desktop app. It is used to create interfaces, prototypes and design systems. Its biggest advantage is collaboration: several people can open the same file at once, leave comments and see each other's changes live. Four areas: Toolbar; Layers panel (left) lists every object in the file as a stack, used to select, rename, reorder, group, hide and lock objects; Canvas (center); Properties panel (right) shows the settings of whatever is selected: size, position, alignment, fill, stroke, corner radius, effects and text options.",
+        ],
+        20: [
+          "13",
+          "Hold the space bar and drag to pan, press Ctrl/Cmd + scroll to zoom, Shift + 1 to fit everything on screen and Shift + 2 to zoom to the selection.",
+        ],
+        21: [
+          "13",
+          "A frame is the main container in Figma. It represents a screen, a page, a poster or a card, and it holds other objects inside it. Press F and pick a preset size in the right panel: Desktop (1440 x 1024), Phone (375 x 812), Presentation (1080 x 1080). Unlike simple rectangles, frames can clip their content, hold a grid, and use Auto Layout.",
+        ],
+        22: [
+          "13",
+          "Use a frame when the object will contain other things (a screen, a card, a button with text). Use a rectangle when it is just a shape (a background block, a divider, a placeholder).",
+        ],
+        23: [
+          "13–14",
+          "Figma gives you three basic shapes: the Rectangle (R), the Ellipse (O) and the Line (L). Hold Shift while drawing a rectangle or ellipse to make a perfect square or circle. With any shape selected you can change: size and position (W, H, X, Y), fill, stroke, corner radius and opacity.",
+        ],
+        24: [
+          "14",
+          "A round profile photo is made by drawing an ellipse, then giving it an image fill. Because the photo lives inside the shape, resizing the shape crops the picture instead of stretching it. Tip: work with real content. Placeholder text such as 'Lorem ipsum' hides problems: real content is longer, shorter or messier than you expect, and the layout must survive it.",
+        ],
+        25: [
+          "14",
+          "Layers are stacked like sheets of paper: the one at the top of the list is in front. Good layer habits: rename layers with meaningful names ('Card Background', 'Follow Button') instead of 'Rectangle 14'; group related objects with Ctrl/Cmd + G; lock backgrounds and hide layers you want to keep but not show; order layers logically: backgrounds at the bottom, text and buttons on top.",
+        ],
+        26: [
+          "14–15",
+          "Select two or more objects and use the Align buttons: align left, horizontal centers, right, top, vertical centers and bottom. Distribute spacing makes the gaps between three or more objects equal, horizontally or vertically.",
+        ],
+        27: [
+          "15",
+          "Shortcuts: Frame F; Rectangle R; Ellipse O; Text T; Line L; Duplicate Ctrl/Cmd + D; Group Ctrl/Cmd + G; Undo Ctrl/Cmd + Z; Zoom to fit Shift + 1; Zoom to selection Shift + 2.",
+        ],
+        28: [
+          "15",
+          "Typography is the art and technique of arranging text so that it is readable, clear and pleasing.",
+        ],
+        29: [
+          "15",
+          "A font family (or typeface) is a set of letterforms designed to work together. Sans-serif: clean, modern, no decorative strokes (Inter, Roboto, Helvetica) – interfaces, body text on screens. Serif: small strokes at letter ends; classic, formal (Georgia, Merriweather) – editorial, books, traditional brands. Monospace: every character has the same width (Roboto Mono, Courier) – code, data, technical content. Display: expressive and decorative (Lobster, Bebas Neue) – large headlines, logos, posters. Rules of thumb: use one or two families in a project; when pairing two families, make them clearly different (for example a serif heading with a sans-serif body) rather than slightly different.",
+        ],
+        30: [
+          "16",
+          "Heading font + body font: Inter Black + Inter Regular (modern, neutral, very consistent); Georgia Bold + Inter Regular (editorial, trustworthy); Bebas Neue + Roboto Regular (bold, energetic, good for posters and events); Merriweather Bold + Open Sans Regular (warm and readable, popular for blogs and news).",
+        ],
+        31: [
+          "16",
+          "Font size controls how big the characters are, and it is the strongest tool for creating hierarchy. Body text for reading should usually be at least 16 px on screen; captions can go down to 12 px but not much smaller. Type scale example: H1 48 px Black 900; H2 32 px Semi Bold 600; H3 24 px Semi Bold 600; Body 16 px Regular 400; Caption 12 px Medium 500.",
+        ],
+        32: [
+          "16",
+          "Font weight is the thickness of the strokes, measured from 100 (Thin) to 900 (Black). Regular (400) for body text, Medium (500) for labels, Semi Bold (600) for subheadings and Bold (700) or Black (900) for strong headlines. Weight lets you create contrast within one family.",
+        ],
+        33: [
+          "16",
+          "Line height (leading) is the vertical distance from one line of text to the next. Too tight and the lines collide; too loose and the paragraph falls apart. For body text a line height of about 140 to 160% of the font size is comfortable (for example 16 px text with 24 to 26 px line height). Large headlines can be tighter, around 110 to 120%.",
+        ],
+        34: [
+          "17",
+          "Letter spacing (tracking) is the space between characters. Large headlines often look better with slightly tighter spacing (for example -2% to -4%), while small uppercase labels and captions need slightly looser spacing (5 to 10%) to stay readable.",
+        ],
+        35: [
+          "17",
+          "Left-aligned text is the easiest to read for left-to-right languages. Centered text works for short headings and buttons, not for long paragraphs. Avoid justified text on screens; it creates uneven gaps between words. Aim for 45 to 75 characters per line.",
+        ],
+        36: [
+          "17",
+          "Mistakes and fixes: too many fonts → limit yourself to one or two families; tiny text → keep body text at 16 px or more; low contrast → check contrast; cramped lines → increase line height to about 150%; all caps everywhere → use caps only for short labels; long lines → keep lines to 45 to 75 characters.",
+        ],
+        37: [
+          "19",
+          "Visual hierarchy is the arrangement of elements by importance, so that users see the most important information first and the least important last. A screen without hierarchy feels like a room where everyone is shouting at once.",
+        ],
+        38: [
+          "19–20",
+          "The tools of hierarchy: Size (bigger things are noticed first); Weight (bold or Black text pulls attention); Color (bright or saturated colors attract the eye); Contrast (the element that differs most from its surroundings wins); Spacing (space around an element isolates and elevates it); Position (top-left is read first in left-to-right languages).",
+        ],
+        39: [
+          "20",
+          "Text hierarchy has four levels: H1 (main heading): the largest and boldest element; one per page; it states what the page is about. H2 (subheading): smaller than H1; introduces a section. Body text: the paragraph content, set at a comfortable reading size. Caption: the smallest level, for notes, dates and labels.",
+        ],
+        40: [
+          "20",
+          "F-pattern: on text-heavy pages people often scan across the top, then down the left side with shorter sweeps. Z-pattern: on simple pages with little text, the eye follows logo, navigation, diagonally across, then the call to action.",
+        ],
+        41: [
+          "20",
+          "Poster method: 1. Rank the content. 2. Assign sizes that follow the ranking, with a clear jump between levels (for example 120, 36, 18 and 12). 3. Add weight: Black or Bold for the top level, Regular for the paragraph. 4. Set the spacing: more space above a heading than below it, so it clearly belongs to the text that follows. 5. Add one accent. 6. Squint and check the order again.",
+        ],
+        42: [
+          "20–21",
+          "The squint test: squint at your design until the text blurs, or zoom out to 25%. The elements you can still see are the top of your hierarchy. If that is not the headline and the main button, adjust the sizes, weights and colors until it is.",
+        ],
+        43: [
+          "21",
+          "Every color is described by three properties: Hue (the basic color family, its position on the wheel), Saturation (how intense or pure the color is, from gray to vivid) and Brightness / lightness (how light or dark it is). Warm colors (red, orange, yellow) feel energetic and close; cool colors (blue, green, purple) feel calm and distant.",
+        ],
+        44: [
+          "21",
+          "Colors carry associations, although these vary between cultures and individuals, so treat them as tendencies, not laws. Blue: trust, calm, professionalism (banks, technology, health, social apps). Green: growth, nature, success, money (finance, wellness, eco brands, success messages). Red: energy, urgency, danger, passion (sales, errors and warnings, food).",
+        ],
+        45: [
+          "22",
+          "Complementary colors sit opposite each other, such as blue and orange: strong contrast and energy; use one as the main color and the other as a small accent. Analogous colors sit next to each other, such as teal, green and yellow-green: natural and calm, but little contrast. Triadic: three colors evenly spaced (vibrant and balanced). Monochromatic: one hue in different tints and shades (safe and cohesive).",
+        ],
+        46: [
+          "22–23",
+          "Interactive states: Default (the normal appearance); Hover / focus (a slightly darker version or a visible focus ring); Pressed (a deeper shade); Disabled (gray, low emphasis); Error (red or coral outline plus a message).",
+        ],
+        47: [
+          "23",
+          "Common color mistakes: too many colors; pure black and pure white everywhere (softened tones #111111 and #FAFAFA feel more refined and are easier on the eyes); saturated colors for large areas (use vivid color for small accents and calm tones for backgrounds); ignoring meaning (a red 'Confirm' button or a green 'Delete' button sends the wrong signal); picking colors by taste alone.",
+        ],
+        48: [
+          "23",
+          "A typical interface palette: Primary color (the brand color, for main buttons and key elements); Secondary / accent colors; Neutrals (whites, grays, near-blacks); Semantic colors (green for success, red for error, yellow for warning, blue for information). The 60-30-10 rule: about 60% of the design is a dominant neutral, 30% a secondary color and 10% a bold accent. Palettes with five or six colors are easier to keep consistent than ten. In Figma, save each color as a color style (with a name such as Primary/Teal), so every use points to one source and can be changed everywhere at once.",
+        ],
+        49: [
+          "24",
+          "Contrast is measured as a ratio from 1:1 (identical) to 21:1 (black on white). WCAG minimums – Level AA: normal text 4.5 : 1; large text (18 pt or 14 pt bold and above) 3 : 1; icons, input borders and other UI components 3 : 1. Level AAA: normal text 7 : 1; large text 4.5 : 1. White on dark teal passes easily, while orange text on a yellow background and light gray on white both fail. Tools: the Stark and Contrast plugins for Figma and the WebAIM contrast checker.",
+        ],
+        50: [
+          "24",
+          "Designing for everyone: do not rely on color alone (about 1 in 12 men has some form of color vision deficiency; a red error border should also have an icon and a message); keep text readable over images (add a dark overlay or a solid background behind text placed on photos); make interactive elements obvious; consider dark mode (pure white on pure black can glare; softer off-white on near-black, such as #0D0D0D, is more comfortable).",
+        ],
+        51: [
+          "26",
+          "A grid system is an invisible structure of columns that every element on the page snaps to. A grid creates alignment, rhythm and consistency, and it makes designs faster to build because many decisions are already made.",
+        ],
+        52: [
+          "26",
+          "Columns: the vertical bands that content is placed in – 12 (desktop), 8 (tablet), 4 (mobile). Margins: the empty space between the content and the edge of the page – 80 px (desktop), 16 to 24 px (mobile). Gutters: the empty space between one column and the next – 24 px (desktop), 16 px (mobile).",
+        ],
+        53: [
+          "27",
+          "Twelve columns are popular because 12 divides evenly into 2, 3, 4 and 6, which allows many layouts: two halves, three thirds, a two-thirds and one-third split (8 + 4), and so on.",
+        ],
+        54: [
+          "27",
+          "Layout patterns: Single column (articles, forms, mobile screens); Split / two column (hero sections, about pages); Card grid – equal cards in rows of 2, 3 or 4 (products, services, portfolios, pricing); Sidebar layout – main content plus a narrower side panel, 8 + 4 columns (magazines, dashboards, documentation); Stacked sections – full-width horizontal bands, one idea each (landing pages).",
+        ],
+        55: [
+          "27",
+          "Elements placed close together are seen as related, and elements placed far apart are seen as separate. This is called the principle of proximity.",
+        ],
+        56: [
+          "28",
+          "Margin: the outer space that separates an element from its neighbors. Padding: the inner space between the edge of a component and its content. Gap: the space Figma places between items inside an Auto Layout frame; it plays the role of margin between siblings. (Padding = space INSIDE a component; margin / gap = space BETWEEN components.)",
+        ],
+        57: [
+          "28",
+          "White space (also called negative space) is the empty area around and between elements. It is not wasted space: it gives the eye a place to rest, separates groups, emphasizes important elements and makes a design feel calm and premium. Micro white space: small gaps between lines, letters and list items. Macro white space: larger spaces between sections, around images and in page margins.",
+        ],
+        58: [
+          "28–29",
+          "Spacing in practice: group related things tightly and separate unrelated groups generously (a label sits closer to its own input than to the next one); small gaps inside components, medium gaps between components, large gaps between sections; make outer space at least as large as inner space (a card with 32 px of padding should not sit 8 px from its neighbor); be consistent.",
+        ],
+        59: [
+          "29",
+          "The 8-point system: use multiples of 8 (8, 16, 24, 32, 40, 48, 64, 80). Using a short set of values makes spacing consistent, speeds up decisions and lines up neatly with screen sizes and developer code. A smaller step of 4 is allowed for fine adjustments.",
+        ],
+        60: [
+          "29–30",
+          "Auto Layout is a Figma feature that makes a frame behave like a flexible container: it arranges its children in a row or column, keeps a fixed gap and padding, and resizes itself when the content changes. It works much like the CSS layout system (Flexbox). To add it, select a frame and press Shift + A. Controls: Direction (horizontal arranges children in a row, e.g. a navigation bar; vertical in a column, e.g. a card); Gap; Padding; Alignment; Space between; Resizing (Fixed, Hug contents or Fill container).",
+        ],
+        61: [
+          "30",
+          "Fixed keeps an exact size (e.g. 100 px) no matter what. Hug contents shrinks or grows to fit what is inside it (Hug for buttons). Fill container stretches to use all the available space (Fill for stretching sections).",
+        ],
+        62: [
+          "30–31",
+          "Building a pricing card: 1. Draw a frame 320 wide, with a white fill, a thin gray stroke and a corner radius of 16. 2. Press Shift + A; direction vertical, padding 32, gap 16. 3. Add the plan name, the price, the period and the feature list as text layers. 4. Add a button frame with its own Auto Layout (horizontal, centered, padding 12 and 16) and set its width to Fill container. 5. Set the card height to Hug contents, then duplicate the card twice and change the text.",
+        ],
+        63: [
+          "31",
+          "Why Auto Layout matters: change the text and the layout adjusts by itself; add or remove an item and the rest re-flow with the same spacing; spacing stays consistent because it is defined once (gap and padding); designs resize between desktop and mobile more easily.",
+        ],
+        64: [
+          "31",
+          "A component lets you define an element once and reuse it everywhere (if you draw every button by hand, changing the corner radius means editing fifty buttons). Main component: the original master element, marked with a purple diamond in the Layers panel. Instance: a linked copy of the main component; when you edit the main component, every instance updates. Overrides: on an instance you can still change things the component allows, such as text or color, without breaking the link. Detach: the instance becomes ordinary layers.",
+        ],
+        65: [
+          "31–32",
+          "Variants group the different versions of one component into a single set, so the designer switches between them from a dropdown. A button might have a Type property (Primary, Secondary, Disabled) and a Size property (Medium, Large), giving six combinations. An input might have a State property (Default, Focused, Error). A text property gives each instance its own label; a boolean property shows or hides a part, such as an optional icon; an instance swap property swaps one icon for another.",
+        ],
+        66: [
+          "32",
+          "Use slashes to organize names into folders: Button/Primary/Medium, Input/Default, Card/Product. Figma builds neat groups from the slashes, and teammates can find things quickly. Component families: small elements (button, icon, input field, badge, avatar) built from shapes and text; compound elements (card, search bar, navigation bar, form) built from several small elements; sections and pages (hero, features section, footer, full screens) built from compound elements.",
+        ],
+        67: [
+          "33",
+          "A design system is a shared collection of rules, components and guidelines that keeps a product consistent, and lets many people work on it without reinventing everything. Well-known examples include Google's Material Design, Apple's Human Interface Guidelines and Atlassian's design system.",
+        ],
+        68: [
+          "33",
+          "A design system contains: Colors (the palette, e.g. Primary/Blue #4A90D9); Typography (e.g. Heading/XL: Inter Black 64); Components (Button, Input, Card); Icons (24 px line icons with 2 px stroke); Spacing rules (multiples of 8; 12-column grid; 80 px margins).",
+        ],
+        69: [
+          "33–34",
+          "Why teams use design systems: Consistency; Speed; Quality (components are tested for accessibility once, then reused everywhere); Easier handoff; Easier change (update one color style or component and the change spreads across the whole product).",
+        ],
+        70: [
+          "34",
+          "How to start a small design system: 1. Audit. 2. Choose the foundations: a palette, a type scale and a spacing scale. 3. Build the smallest components first. 4. Combine them into cards, navigation bars and sections. 5. Name and document everything. 6. Maintain it.",
+        ],
+        71: [
+          "34",
+          "Professional systems store values such as colors, font sizes and spacing as named tokens (for example 'color-primary' or 'space-24'). A token has one name in the design file and the code, so design and development never drift apart. In Figma, color styles, text styles and variables play the same role.",
+        ],
+        72: [
+          "34–35",
+          "Responsive design means the design adapts to different screen sizes so that it stays usable and attractive everywhere. Desktop: 1280 to 1440 px, 12 columns. Tablet: 768 to 1024 px, 8 columns (two-column layouts, smaller margins, navigation may collapse). Mobile: 320 to 428 px (375 is common), 4 columns (single column, hamburger menu, stacked cards, 16 to 24 px padding).",
+        ],
+        73: [
+          "35",
+          "Desktop vs mobile: Navigation – horizontal bar with links vs logo plus hamburger menu. Feature cards – three cards in a row vs stacked vertically. Headline – 64 px vs 36 px. Section padding – 80 px vs 24 px. Buttons – fixed width, side by side vs full width, stacked.",
+        ],
+        74: [
+          "35",
+          "A breakpoint is the screen width at which the layout changes. For example, a row of three feature cards on desktop becomes a stack of three cards when the screen drops below about 768 px.",
+        ],
+        75: [
+          "35–36",
+          "Responsive techniques: Stack instead of squeeze (turn horizontal rows into vertical columns on small screens); Reduce size and spacing; Make controls full width; Swap navigation (hamburger menu or bottom tab bar); Hide or reorder. Mobile-first: start with the smallest screen, which forces you to prioritize ruthlessly, then add space and columns as the screen grows.",
+        ],
+        76: [
+          "36",
+          "Constraints: when you resize a frame, objects inside it respond according to their constraints. Horizontal: Left, Right, Left and Right, Center and Scale. Vertical: Top, Bottom, Top and Bottom, Center and Scale. A logo pinned to the Left and a menu icon pinned to the Right stay at their edges while the frame gets wider, and an element with Left and Right stretches.",
+        ],
+        77: [
+          "36",
+          "Usability is how easily and satisfyingly people can use a product to achieve their goals. Accessibility extends this to everyone, including people with visual, hearing, motor or cognitive differences, temporary injuries or difficult situations.",
+        ],
+        78: [
+          "36–37",
+          "Nielsen's ten usability heuristics: Visibility of system status (always tell users what is going on: loading, saved, sent); Match with the real world; User control and freedom; Consistency and standards; Error prevention (design so mistakes are hard to make: confirmations, sensible defaults); Recognition over recall (show options instead of making people remember them); Flexibility and efficiency; Minimalist design; Help with errors (say what went wrong and how to fix it, in plain language); Help and documentation.",
+        ],
+        79: [
+          "37",
+          "Quick guide to usability testing: 1. Pick a task, for example 'Find the pricing and start a free trial.' 2. Recruit three to five people who resemble your persona. 3. Ask them to think aloud while they use your prototype; do not help or explain. 4. Observe and take notes: where do they hesitate, click the wrong thing or look confused? 5. Find the patterns, fix the biggest problems first, then test again.",
+        ],
+        80: [
+          "37",
+          "WCAG is organized around four principles, POUR: Perceivable (visible and audible to everyone), Operable (usable with mouse, touch, keyboard and assistive tools), Understandable (clear language and predictable behavior) and Robust (works with many browsers and technologies). Habits for designers: keep text contrast at 4.5 : 1 or better and make text at least 16 px; make tap targets at least 44 x 44 px on mobile; do not rely on color alone; provide clear focus states; write meaningful labels and add alt text.",
+        ],
+        82: [
+          "37–38",
+          "Navigation should answer three questions at all times: Where am I? Where can I go? How do I get back? Hamburger menu: a three-line icon that opens a hidden menu; it saves space on mobile, but hides the options, so keep the most important actions visible outside it. Bottom tab bar: three to five icons with labels at the bottom of a phone screen; easy to reach with a thumb.",
+        ],
+        83: [
+          "38–39",
+          "Call to action (CTA): One primary CTA per screen; give it the strongest color and the largest size, and make secondary actions outlined or quieter. Use action words that say what happens: 'Start free trial' is better than 'Submit'. Make it look clickable. Surround it with space and place it where the eye lands. Repeat it at natural points on long pages, always with the same wording.",
+        ],
+        84: [
+          "39",
+          "Microcopy is the small pieces of text on buttons, labels and messages. 'Create my account' tells people exactly what will happen; 'Submit' does not. Good microcopy is short, specific and friendly.",
+        ],
+        85: [
+          "39",
+          "Final checklist: Does the screen have a clear hierarchy, and is the main action obvious? Are colors, fonts and spacing taken from the design system? Does it work at desktop, tablet and mobile widths? Does all text pass contrast, and are tap targets at least 44 px? Can a new user tell where they are, where they can go and what to do next?",
+        ],
+      };
+      var M = {};
+      (
+        "1=35 2=37 3=45 4=48 5=50 6=47 7=34 8=52 9=29 10=31 11=33 12=38 13=39 14=40 15=43 16=45 17=49 18=44 19=48 20=49 21=52 22=53 23=59 24=32 25=35 26=42 27=43 28=49 29=45 30=52 31=28 32=33+34 33=29 34=37 35=38 36=39 37=40 38=42 39=43 40=43 41=44 42=44 43=44 44=48 45=48 46=48 47=49 48=49 49=31 50=36 51=29 52=47 53=49 54=50 55=51 56=52 57=52 58=52 59=55 60=57 61=57 62=59 63=29 64=29 65=35 66=33 67=45 68=45 69=49 70=43 71=48 72=43 73=39 74=50 75=56 76=52+72 77=33 78=36 79=31 80=32+38 81=34 82=30 83=41 84=37 85=47 86=49 87=48 88=50 89=46 90=50 91=47+50 92=48+44 93=41+31 94=36+49 95=35 96=50 97=58 98=59 99=58 100=54 " +
+        "101=1+2 102=3 103=8+9 104=13 105=19 106=21 107=25 108=56 109=64 110=60 111=67 112=74 113=83 114=80 115=1 116=11 117=15 118=7 119=17 120=16 121=19 122=27 123=20 124=61 125=64 126=68 127=75 128=78 129=80 130=60 131=10 132=12 133=17 134=21 135=64 136=65 137=71 138=75 139=0 140=1 141=2 142=3 143=5 144=6 145=8 146=9 147=9 148=10 149=12 150=12 151=12 152=13 153=14 154=17 155=19 156=19 157=19 158=22 159=21 160=23 161=23 162=23 163=24 164=24 165=25 166=26 167=60 168=60 169=61 170=63 171=64 172=64 173=65 174=66 175=67 176=68 177=69 178=70 179=71 180=72 181=72 182=75 183=76 184=77 185=78 186=80 187=80 188=82 189=83 190=84 191=4 192=11 193=16 194=7 195=7 196=19 197=64 198=60 199=66 200=73 201=82 202=75 203=78 204=60 205=13 206=5 207=8 208=8 209=10 210=11 211=12 212=14 213=18 214=25 215=25 216=26 217=62 218=61 219=65 220=65 221=64 222=73 223=75 224=76 225=72 226=78 227=79 228=83 229=61 230=85"
+      )
+        .split(" ")
+        .forEach(function (s) {
+          if (!s) return;
+          var a = s.split("=");
+          M[a[0]] = a[1].split("+").map(Number).filter(Boolean);
+        });
+      var N = {
+        53: "The book gives #4A90D9 only as an example color and says normal text needs 4.5 : 1. The 3.3 : 1 and #2563EB (5.2 : 1) figures are from the   , not from the book.",
+        86: "The book says normal text needs 4.5 : 1. The 3.3 : 1 and #2563EB (5.2 : 1) figures are from the   , not from the book.",
+        114: "The book says tap targets should be at least 44 x 44 px. The WCAG 2.2 minimum of 24 x 24 px is not in the book.",
+        139: "Dev Mode (Shift + D) is not mentioned in the theory book.",
+        159: "The book lists the Presentation preset as 1080 x 1080; the    says 1920 x 1080.",
+        176: "In the book the Primary/Blue example is #4A90D9; the    uses #2563EB.",
+        204: "The book only says Auto Layout works like CSS Flexbox. Variables ↔ CSS custom properties and breakpoints ↔ media queries are not in the book.",
+        229: "The book explains Hug contents and Fill container, but the CSS equivalents (fit-content, flex: 1, rem units) are not in the book.",
+      };
+      function src(n) {
+        var ids = M[n] || [],
+          h = '<div class="src">';
+        if (!ids.length)
+          h +=
+            "<b>📖 In the book:</b> <em>this point is not found in the theory PDF.</em>";
+        else
+          ids.forEach(function (i) {
+            var p = P[i];
+            h +=
+              '<div class="sp"><b>📖 In the book · page ' +
+              p[0] +
+              "</b><p>" +
+              esc(p[1]) +
+              "</p></div>";
+          });
+        if (N[n]) h += '<p class="note">⚠ ' + esc(N[n]) + "</p>";
+        return h + "</div>";
+      }
+
+      function R(a, b) {
+        var r = [];
+        for (var i = a; i <= b; i++) r.push(i);
+        return r;
+      }
+      var L = [
+        {
+          id: "l1",
+          t: "Item 1 · Typography",
+          k: "TPK16",
+          n: [1, 7, 9, 10, 11, 24, 25, 31, 32, 33, 49, 50, 51].concat(
+            R(63, 66),
+            R(77, 82),
+            [94, 95],
+          ),
+        },
+        {
+          id: "l2",
+          t: "Item 2 · Visual Hierarchy",
+          k: "TPK16",
+          n: [2, 12, 13, 14, 26, 34, 35, 36, 37, 38, 73, 83, 84, 93],
+        },
+        {
+          id: "l3",
+          t: "Item 3 · Color Theory",
+          k: "TPK16",
+          n: [3, 4, 5, 6].concat(
+            R(15, 20),
+            [27, 28, 29],
+            R(39, 48),
+            [52, 53, 54],
+            R(67, 72),
+            [74],
+            R(85, 92),
+            [96],
+          ),
+        },
+        {
+          id: "l4",
+          t: "Item 4 · Grids, Spacing & Layout",
+          k: "TPK16",
+          n: [8, 21, 22, 23, 30].concat(R(55, 62), [75, 76, 97, 98, 99, 100]),
+        },
+        {
+          id: "l5",
+          t: "Item 5 · UI/UX, Personas & Research",
+          k: "TPK18",
+          n: [101, 102, 103, 115, 116, 118, 119, 131, 132, 133].concat(
+            R(140, 151),
+            [154, 191, 192, 194, 195],
+            R(206, 211),
+          ),
+        },
+        {
+          id: "l6",
+          t: "Item 6 · Wireframe, Mockup & Prototype",
+          k: "TPK18",
+          n: [104, 117, 120, 152, 153, 193, 205, 212, 213],
+        },
+        {
+          id: "l7",
+          t: "Item 7 · Figma Basics",
+          k: "TPK18",
+          n: [105, 106, 107, 121, 122, 123, 134, 139].concat(
+            R(155, 166),
+            [196, 214, 215, 216],
+          ),
+        },
+        {
+          id: "l8",
+          t: "Item 8 · Auto Layout & Components",
+          k: "TPK18",
+          n: [108, 109, 110, 124, 125, 130, 135, 136].concat(
+            R(167, 174),
+            [197, 198, 199],
+            R(217, 221),
+          ),
+        },
+        {
+          id: "l9",
+          t: "Item 9 · Design Systems",
+          k: "TPK18",
+          n: [111, 126, 137].concat(R(175, 179)),
+        },
+        {
+          id: "l10",
+          t: "Item 10 · Responsive, Usability & Accessibility",
+          k: "TPK18",
+          n: [112, 113, 114, 127, 128, 129, 138].concat(
+            R(180, 190),
+            R(200, 204),
+            R(222, 230),
+          ),
+        },
+      ];
+      function typ(n) {
+        return n <= 8
+          ? "tf"
+          : n <= 23
+            ? "mc"
+            : n <= 30
+              ? "fb"
+              : n <= 100
+                ? "wr"
+                : n <= 114
+                  ? "tf"
+                  : n <= 130
+                    ? "mc"
+                    : n <= 139
+                      ? "fb"
+                      : "wr";
+      }
+      var TL = {
+        tf: "True / False",
+        mc: "Multiple choice",
+        fb: "Complete",
+        wr: "Written",
+      };
+      var B = {};
+      D.forEach(function (d) {
+        B[d[0]] = d;
+      });
+      var Q = [
+        {
+          mc: [10, 16, 17, 19, 22, 117, 124, 129],
+          tf: [2, 4, 5, 7, 102, 109],
+          fb: [25, 28, 131, 137],
+          wr: [38, 86, 169, 193],
+        },
+        {
+          mc: [9, 15, 20, 21, 116, 120, 127, 128],
+          tf: [3, 6, 8, 107, 111, 113],
+          fb: [29, 30, 134, 135],
+          wr: [62, 92, 177, 206],
+        },
+      ];
+      var tab = "all",
+        quiz = 0,
+        E = function (i) {
+          return document.getElementById(i);
+        };
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      }
+      function shuffle(a) {
+        a = a.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1)),
+            t = a[i];
+          a[i] = a[j];
+          a[j] = t;
+        }
+        return a;
+      }
+      function tabs() {
+        var h =
+          '<button class="tab' +
+          (tab == "all" ? " on" : "") +
+          '" data-t="all">All (230)</button>';
+        L.forEach(function (l) {
+          h +=
+            '<button class="tab' +
+            (tab == l.id ? " on" : "") +
+            '" data-t="' +
+            l.id +
+            '">' +
+            l.t.split(" · ")[0] +
+            " · " +
+            l.t.split(" · ")[1].split(",")[0] +
+            "</button>";
+        });
+        h +=
+          '<button class="tab q' +
+          (tab == "quiz" ? " on" : "") +
+          '" data-t="quiz">Quizzes</button>';
+        E("tabs").innerHTML = h;
+      }
+      function card(d) {
+        var n = d[0],
+          t = typ(n),
+          h =
+            '<div class="card" data-n="' +
+            n +
+            '"><div class="qh"><span class="num">' +
+            n +
+            '</span><span class="qt">' +
+            esc(d[1]) +
+            '</span><span class="bd">' +
+            TL[t] +
+            "</span></div>";
+        if (t == "mc") {
+          h += '<div class="opts">';
+          d[2].forEach(function (o, i) {
+            var c = "ABCD"[i];
+            h +=
+              '<div class="opt' +
+              (c == d[3] ? " right-o" : "") +
+              '" data-c="' +
+              c +
+              '">' +
+              c.toLowerCase() +
+              ") " +
+              esc(o) +
+              "</div>";
+          });
+          h +=
+            '</div><div class="ans"><b>Answer: ' +
+            d[3] +
+            "</b> – " +
+            esc(d[2]["ABCD".indexOf(d[3])]) +
+            src(n) +
+            "</div>";
+        } else
+          h +=
+            '<div class="ans"><b>Answer:</b> ' + esc(d[2]) + src(n) + "</div>";
+        return (
+          h +
+          '<div class="hint">Click the question to show the answer</div></div>'
+        );
+      }
+      function list() {
+        var q = E("s").value.trim().toLowerCase(),
+          ids;
+        if (tab == "all")
+          ids = D.map(function (d) {
+            return d[0];
+          });
+        else
+          ids = L.filter(function (l) {
+            return l.id == tab;
+          })[0]
+            .n.slice()
+            .sort(function (a, b) {
+              return a - b;
+            });
+        var r = ids
+          .map(function (n) {
+            return B[n];
+          })
+          .filter(function (d) {
+            if (!q) return true;
+            var s = (
+              d[0] +
+              " " +
+              d[1] +
+              " " +
+              (typeof d[2] == "object" ? d[2].join(" ") : d[2]) +
+              " " +
+              (d[3] || "")
+            ).toLowerCase();
+            return s.indexOf(q) > -1;
+          });
+        var l = L.filter(function (x) {
+          return x.id == tab;
+        })[0];
+        E("info").textContent =
+          (l ? l.k + " · " : "") +
+          r.length +
+          " question" +
+          (r.length == 1 ? "" : "s") +
+          (q ? ' matching "' + E("s").value.trim() + '"' : "");
+        E("out").innerHTML = r.length
+          ? r.map(card).join("")
+          : '<div class="empty">No questions found.</div>';
+      }
+      function quizView() {
+        var z = Q[quiz],
+          h =
+            '<p class="info">Each quiz mixes questions chosen from the whole bank (TPK16 + TPK18) that are likely to appear in the end-of-year exam. Question numbers match the bank. Questions are shuffled inside each section.</p><div style="display:flex;gap:8px;margin-bottom:8px"><button class="btn' +
+            (quiz == 0 ? " pri" : "") +
+            '" data-qz="0">Quiz 1</button><button class="btn' +
+            (quiz == 1 ? " pri" : "") +
+            '" data-qz="1">Quiz 2</button><button class="btn" data-qz="s">Shuffle order</button></div>';
+        var secs = [
+          ["mc", "Part A · Multiple choice (click your answer)"],
+          ["tf", "Part B · True / False (click your answer)"],
+          ["fb", "Part C · Complete the sentence"],
+          ["wr", "Part D · Written questions"],
+        ];
+        secs.forEach(function (s) {
+          h += '<h3 class="sec">' + s[1] + "</h3>";
+          shuffle(z[s[0]]).forEach(function (n) {
+            var d = B[n];
+            if (s[0] == "tf") {
+              h +=
+                '<div class="card tfq" data-n="' +
+                n +
+                '" data-a="' +
+                d[2] +
+                '"><div class="qh"><span class="num">' +
+                n +
+                '</span><span class="qt">' +
+                esc(d[1]) +
+                '</span></div><div class="tfb"><button class="btn" data-v="True">True</button><button class="btn" data-v="False">False</button></div><div class="ans"><b>Answer:</b> ' +
+                d[2] +
+                src(n) +
+                "</div></div>";
+            } else if (s[0] == "mc") {
+              h +=
+                '<div class="card mcq" data-n="' +
+                n +
+                '" data-a="' +
+                d[3] +
+                '"><div class="qh"><span class="num">' +
+                n +
+                '</span><span class="qt">' +
+                esc(d[1]) +
+                '</span></div><div class="opts">';
+              d[2].forEach(function (o, i) {
+                h +=
+                  '<div class="opt" data-c="' +
+                  "ABCD"[i] +
+                  '">' +
+                  "abcd"[i] +
+                  ") " +
+                  esc(o) +
+                  "</div>";
+              });
+              h +=
+                '</div><div class="ans"><b>Answer: ' +
+                d[3] +
+                "</b>" +
+                src(n) +
+                "</div></div>";
+            } else h += card(d);
+          });
+        });
+        h +=
+          '<div class="score"><span id="sc">Score: 0 / ' +
+          (z.mc.length + z.tf.length) +
+          ' (auto-marked parts A and B)</span><button class="btn" data-qz="r">Restart</button></div>';
+        E("out").innerHTML = h;
+        E("info").textContent = "";
+        window.sc = 0;
+      }
+      function show() {
+        E("bar").style.display = tab == "quiz" ? "none" : "flex";
+        if (tab == "quiz") quizView();
+        else list();
+        tabs();
+      }
+      document.addEventListener("click", function (e) {
+        var t = e.target;
+        var b = t.closest("[data-t]");
+        if (b) {
+          tab = b.dataset.t;
+          show();
+          return;
+        }
+        var z = t.closest("[data-qz]");
+        if (z) {
+          var v = z.dataset.qz;
+          if (v == "0" || v == "1") quiz = +v;
+          quizView();
+          return;
+        }
+        var tb = t.closest(".tfb .btn");
+        if (tb) {
+          var c = tb.closest(".card");
+          if (c.classList.contains("open")) return;
+          c.classList.add("open");
+          var ok = tb.dataset.v == c.dataset.a;
+          tb.style.background = ok ? "var(--okb)" : "var(--badb)";
+          tb.style.color = ok ? "var(--ok)" : "var(--bad)";
+          if (ok) window.sc++;
+          upd();
+          return;
+        }
+        var mo = t.closest(".mcq .opt");
+        if (mo) {
+          var c = mo.closest(".card");
+          if (c.classList.contains("open")) return;
+          c.classList.add("open");
+          var ok = mo.dataset.c == c.dataset.a;
+          mo.classList.add(ok ? "ok" : "no");
+          if (!ok) {
+            var r = c.querySelector('[data-c="' + c.dataset.a + '"]');
+            r.classList.add("ok");
+          } else window.sc++;
+          upd();
+          return;
+        }
+        var bo = t.closest(".opts .opt");
+        if (bo) {
+          var c = bo.closest(".card");
+          c.classList.add("open");
+          var ok = bo.classList.contains("right-o");
+          bo.classList.add(ok ? "ok" : "no");
+          c.querySelectorAll(".right-o").forEach(function (o) {
+            o.classList.add("right");
+          });
+          return;
+        }
+        var qh = t.closest(".qh");
+        if (qh) {
+          var c = qh.parentNode;
+          if (c.classList.contains("mcq") || c.classList.contains("tfq"))
+            return;
+          c.classList.toggle("open");
+          c.querySelectorAll(".right-o").forEach(function (o) {
+            o.classList.toggle("right");
+          });
+        }
+      });
+      function upd() {
+        var z = Q[quiz];
+        E("sc").textContent =
+          "Score: " +
+          window.sc +
+          " / " +
+          (z.mc.length + z.tf.length) +
+          " (auto-marked parts A and B)";
+      }
+      E("s").addEventListener("input", list);
+      E("exp").onclick = function () {
+        document.querySelectorAll("#out .card").forEach(function (c) {
+          c.classList.add("open");
+          c.querySelectorAll(".right-o").forEach(function (o) {
+            o.classList.add("right");
+          });
+        });
+      };
+      E("col").onclick = function () {
+        document.querySelectorAll("#out .card").forEach(function (c) {
+          c.classList.remove("open");
+          c.querySelectorAll(".right-o").forEach(function (o) {
+            o.classList.remove("right");
+          });
+        });
+      };
+      show();
+    </script>
+  </body>
+</html>
